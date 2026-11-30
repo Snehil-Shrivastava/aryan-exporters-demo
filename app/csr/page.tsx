@@ -16,6 +16,7 @@ const CSR = () => {
       {csrStories.map((csr, index) => (
         <CSRStories
           key={index}
+          id={csr.id}
           title={csr.title}
           header={csr.header}
           bodyTxt1={csr.bodyTxt1}

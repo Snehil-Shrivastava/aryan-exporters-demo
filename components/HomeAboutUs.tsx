@@ -2,6 +2,7 @@ import homeAboutImg from "@/public/images/Landing-page-about.JPG.webp";
 import logo from "@/public/aryan_exporters_logo.svg";
 import Image from "next/image";
 import HomeAboutStats from "./HomeAboutStats";
+import Link from "next/link";
 
 const HomeAboutUs = () => {
   return (
@@ -54,12 +55,13 @@ const HomeAboutUs = () => {
             </p>
           </div>
 
-          <button
-            type="button"
+          <Link
+            // type="button"
+            href="/about"
             className="rounded-full bg-brand-red px-4 lg:px-6 2xl:px-8 py-2 text-sm md:text-base lg:text-lg 2xl:text-xl font-semibold text-white transition-opacity active:opacity-90"
           >
             Read the full story
-          </button>
+          </Link>
         </div>
       </div>
 

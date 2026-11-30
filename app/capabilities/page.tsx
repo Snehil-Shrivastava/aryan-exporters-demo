@@ -26,8 +26,9 @@ const Capabilities = () => {
       <CapabilitiesBanner />
       <div className="px-10 max-lg:px-4 max-w-[1920px] mx-auto w-full pt-30 max-1440p:pt-15">
         <div className="flex flex-col gap-35 max-xl:gap-15 xl:max-1440p:gap-20">
-          <CapabilitiesStage1 />
+          <CapabilitiesStage1 id="designR&D" />
           <CapabilitiesStage1
+            id="manufacture"
             reverse={true}
             stage="stage 02"
             stageTitle="Manufacture"
@@ -38,6 +39,7 @@ const Capabilities = () => {
             image={stage2Img}
           />
           <CapabilitiesStage1
+            id="testing"
             stage="stage 03"
             stageTitle="Testing"
             text1="An independent judgement on how we test, not a statement about how we manufacture."

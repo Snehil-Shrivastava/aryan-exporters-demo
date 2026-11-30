@@ -459,117 +459,153 @@ export const AboutAwardsData = [
 
 export const Collaborators = [
   {
+    id: "teknoloji",
     img: teknoloji,
   },
   {
+    id: "rfcomm",
     img: rfcomm,
   },
   {
+    id: "ideasunlimited",
     img: ideasunlimited,
   },
   {
+    id: "tictag",
     img: tictag,
   },
   {
+    id: "lanxess",
     img: lanxess,
   },
   {
+    id: "suda",
     img: suda,
   },
   {
+    id: "covestro",
     img: covestro,
   },
   {
+    id: "pamozdi",
     img: pamozdi,
   },
   {
+    id: "sojitz",
     img: sojitz,
   },
   {
+    id: "geh",
     img: geh,
   },
   {
+    id: "iitroorkee",
     img: iitroorkee,
   },
 ];
 
 export const Partners = [
   {
+    id: "covestro",
     img: covestro,
   },
   {
+    id: "kunwar",
     img: kunwar,
   },
   {
+    id: "lanxess",
     img: lanxess,
   },
   {
+    id: "royalispat",
     img: royalispat,
   },
   {
+    id: "sadhuforging",
     img: sadhuforging,
   },
 ];
 
 export const Customers = [
   {
+    id: "banaraslocomotive",
     img: banaraslocomotive,
   },
   {
+    id: "beml",
     img: beml,
   },
   {
+    id: "bhel",
     img: bhel,
   },
   {
+    id: "brandalloys",
     img: brandalloys,
   },
   {
+    id: "chitaranjanlocomotive",
     img: chitaranjanlocomotive,
   },
   {
+    id: "indiandefence",
     img: indiandefence,
   },
   {
+    id: "indiannavy",
     img: indiannavy,
   },
   {
+    id: "indianrailways",
     img: indianrailways,
   },
   {
+    id: "integratedcoachfactory",
     img: integratedcoachfactory,
   },
   {
+    id: "jupiterwagons",
     img: jupiterwagons,
   },
   {
+    id: "lnt",
     img: lnt,
   },
   {
+    id: "mazagoandock",
     img: mazagoandock,
   },
   {
+    id: "moderncoachfactory",
     img: moderncoachfactory,
   },
   {
+    id: "nalco",
     img: nalco,
   },
   {
+    id: "patialalocomotiveworks",
     img: patialalocomotiveworks,
   },
   {
+    id: "railcoachfactory",
     img: railcoachfactory,
   },
   {
+    id: "rdso",
     img: rdso,
   },
   {
+    id: "rdso2",
     img: rdso2,
   },
   {
+    id: "texmacorail",
     img: texmacorail,
   },
   {
+    id: "titagarhrailsystem",
     img: titagarhrailsystem,
   },
 ];
@@ -1207,6 +1243,7 @@ export const CareersWork = [
 
 export const CSRStoriesData = [
   {
+    id: "environment",
     title: "environment",
     header: "A planted campus, and Save Soil",
     bodyTxt1:
@@ -1216,6 +1253,7 @@ export const CSRStoriesData = [
     image: environmentImg,
   },
   {
+    id: "community and healthcare",
     title: "community and healthcare",
     header: "A clinic on the works site",
     bodyTxt1:
@@ -1225,6 +1263,7 @@ export const CSRStoriesData = [
     image: communityImg,
   },
   {
+    id: "the temple",
     title: "the temple",
     header: "The temple at the works",
     bodyTxt1:

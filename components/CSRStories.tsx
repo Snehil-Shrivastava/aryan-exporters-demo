@@ -2,6 +2,7 @@ import Image, { StaticImageData } from "next/image";
 import placeholderImg from "@/public/images/CSR_environment.png";
 
 const CSRStories = ({
+  id,
   title,
   header,
   bodyTxt1,
@@ -10,6 +11,7 @@ const CSRStories = ({
   className,
   bgColor,
 }: {
+  id?: string;
   title: string;
   header: string;
   bodyTxt1: string;
@@ -19,7 +21,7 @@ const CSRStories = ({
   bgColor: string;
 }) => {
   return (
-    <div className={`${bgColor}`}>
+    <div className={`${bgColor}`} id={id}>
       <div
         className={`px-10 max-lg:px-4 max-w-[1920px] mx-auto w-full pt-15 pb-15`}
       >

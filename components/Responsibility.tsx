@@ -1,6 +1,7 @@
 import Image from "next/image";
 import environment from "@/public/images/Lanidng-page-CSR-3.JPG.webp";
 import healthcare from "@/public/images/Landing-page-CSR-1.JPG.webp";
+import Link from "next/link";
 
 const Responsibility = () => {
   return (
@@ -20,7 +21,7 @@ const Responsibility = () => {
         </p>
       </div>
       <div className="flex max-lg:flex-col max-xl:flex-wrap gap-40 justify-between max-xl:gap-20 py-10">
-        <div className="flex-1">
+        <Link href="/csr/#environment" className="flex-1">
           <div className="relative w-full aspect-12/6">
             <Image
               src={environment}
@@ -38,8 +39,8 @@ const Responsibility = () => {
               the Conscious Planet movement, across the workforce.
             </p>
           </div>
-        </div>
-        <div className="flex-1">
+        </Link>
+        <Link href="/csr/#community and healthcare" className="flex-1">
           <div className="relative w-full aspect-12/6">
             <Image
               src={healthcare}
@@ -57,7 +58,7 @@ const Responsibility = () => {
               medicine to anyone who needs it.
             </p>
           </div>
-        </div>
+        </Link>
       </div>
     </div>
   );

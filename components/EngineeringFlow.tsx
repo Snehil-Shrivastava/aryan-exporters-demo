@@ -3,6 +3,7 @@
 import Video from "next-video";
 import placeholderVideo from "@/videos/Aryan Exporters v2.mp4";
 import { useState, useEffect } from "react";
+import Link from "next/link";
 
 const tabsData = [
   {
@@ -11,6 +12,7 @@ const tabsData = [
     label: "Design and R&D",
     description:
       "Material selection, geometry and structural analysis against your load case. AutoCAD and SolidWorks for design, ANSYS for analysis. Delivering a design to review, an FEA report and drawings.",
+    linkTo: "/capabilities/#designR&D",
   },
   {
     id: 1,
@@ -18,6 +20,7 @@ const tabsData = [
     label: "Manufacture",
     description:
       "Rubber, engineering plastic and polyurethane moulding under ISO 9001 and, for rolling stock, IRIS. PLC-controlled injection, automatic batching and automatic adhesive application. First article inspection and batch records with every order.",
+    linkTo: "/capabilities/#manufacture",
   },
   {
     id: 2,
@@ -25,6 +28,7 @@ const tabsData = [
     label: "Testing",
     description:
       "NABL accreditation to ISO/IEC 17025:2017. Rheometer, tensile, universal testing, fatigue and torque. Quality controlled at incoming material, in process and finished product, with endurance and field trials before release.",
+    linkTo: "/capabilities/#testing",
   },
   {
     id: 3,
@@ -32,6 +36,7 @@ const tabsData = [
     label: "Success Stories",
     description:
       "A fully indigenised air spring assembly. A modular constant contact side bearer, in service since 2005. A single-piece traction motor bellow. The Happy Pad spring pad.",
+    linkTo: "/success-stories",
   },
 ];
 
@@ -139,9 +144,12 @@ export default function EngineeringFlow() {
                     <p className="text-sm xl:text-base leading-relaxed text-white/90 mb-8">
                       {tab.description}
                     </p>
-                    <button className="mt-auto self-end font-bold text-sm md:text-base hover:underline underline-offset-4 text-white">
+                    <Link
+                      href={tab.linkTo}
+                      className="mt-auto self-end font-bold text-sm md:text-base hover:underline underline-offset-4 text-white"
+                    >
                       Know More
-                    </button>
+                    </Link>
                   </div>
                 </div>
               </div>

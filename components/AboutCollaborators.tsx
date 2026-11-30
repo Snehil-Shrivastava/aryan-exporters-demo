@@ -8,7 +8,7 @@ const AboutCollaborators = ({
 }: {
   sectionHeading?: string;
   isLogoVisible?: boolean;
-  logoData?: { img: StaticImageData }[];
+  logoData?: { img: StaticImageData; id: string }[];
 }) => {
   const collaborators = logoData ? logoData : Collaborators;
   return (
@@ -25,15 +25,28 @@ const AboutCollaborators = ({
         {collaborators.map((collaborator, index) => (
           <div
             key={index}
-            className="group relative flex aspect-3/2 max-sm:aspect-3.5/2 sm:max-lg:aspect-2.5/1.5 grow basis-full items-center justify-center border-b-5 border-r-5 border-neutral-300 bg-white p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-md max-xl:p-4 sm:basis-[calc(50%-0.75rem)] lg:basis-0 lg:max-w-110.5 select-none"
+            className="group relative flex aspect-3/2 max-sm:aspect-3.5/2 sm:max-lg:aspect-2.5/1.5 grow shrink-0 basis-full items-center justify-center border-b-5 border-r-5 border-neutral-300 bg-white p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-md max-xl:p-4 sm:basis-[calc(50%-0.75rem)] lg:basis-0 lg:max-w-110.5 select-none"
           >
             <div className="relative h-full w-full">
               {isLogoVisible && (
                 <Image
                   src={collaborator.img}
                   alt={`logo`}
-                  className="object-contain filter transition-all duration-300"
+                  className={`object-contain filter transition-all duration-300 ${
+                    ["banaraslocomotive", "nalco"].includes(collaborator.id)
+                      ? "scale-160"
+                      : [
+                            "moderncoachfactory",
+                            "integratedcoachfactory",
+                            "indiannavy",
+                            "patialalocomotiveworks",
+                            "chitaranjanlocomotive",
+                          ].includes(collaborator.id)
+                        ? "scale-120"
+                        : ""
+                  }`}
                   fill
+                  sizes="(min-width: 1024px) 15vw, (min-width: 640px) 220px, 180px"
                 />
               )}
             </div>

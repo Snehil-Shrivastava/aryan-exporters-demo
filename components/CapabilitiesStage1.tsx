@@ -15,6 +15,7 @@ const defaultListItems = [
 ];
 
 const CapabilitiesStage1 = ({
+  id,
   stage,
   stageTitle,
   image,
@@ -24,6 +25,7 @@ const CapabilitiesStage1 = ({
   listItems,
   reverse = false,
 }: {
+  id?: string;
   stage?: string;
   stageTitle?: string;
   image?: StaticImageData;
@@ -39,6 +41,7 @@ const CapabilitiesStage1 = ({
   return (
     <div
       className={`flex gap-25 xl:max-1440p:gap-15 ${reverse ? "xl:flex-row-reverse" : ""}`}
+      id={id}
     >
       <div className="overflow-hidden rounded-xl flex-[0.4] relative min-h-200 max-xl:hidden">
         <Image
