@@ -1,14 +1,22 @@
-import React from "react";
+import Image from "next/image";
+import capabiltiesHeaderImg from "@/public/images/capabilities/capabilities-header.jpg";
 
 const CapabilitesHeader = () => {
   return (
     <section className="px-10 max-lg:px-4 max-w-[1920px] mx-auto w-full">
-      <div className="overflow-hidden mb-15 max-lg:mb-8">
-        <div>
+      <div className="overflow-hidden mb-15 max-lg:mb-8 relative text-white rounded-2xl px-25 py-15 max-xl:px-10 max-xl:py-10">
+        <Image
+          src={capabiltiesHeaderImg}
+          alt=""
+          fill
+          className="object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-linear-to-r from-brand-red from-10% via-brand-red/70 to-transparent" />
+        <div className="relative z-10">
           <p className="text-2xl max-lg:text-lg font-medium mb-2">
             Capabilities
           </p>
-          <h1 className="max-lg:text-3xl lg:max-1440p:text-5xl 1440p:text-6xl font-bold text-brand-red 1440p:leading-16">
+          <h1 className="max-lg:text-3xl lg:max-1440p:text-5xl 1440p:text-6xl font-bold 1440p:leading-16">
             Design, manufacture and test, on one site
           </h1>
           <p className="leading-relaxed mt-6 text-lg max-lg:text-base">
@@ -61,7 +69,7 @@ const CapabilitesHeader = () => {
           </div>
         </div>
       </div>
-      <div className="w-full aspect-3/1.5 max-lg:aspect-3/2 bg-neutral-200 rounded-xl mt-15 max-lg:mb-20" />
+      {/* <div className="w-full aspect-3/1.5 max-lg:aspect-3/2 bg-neutral-200 rounded-xl mt-15 max-lg:mb-20" /> */}
     </section>
   );
 };

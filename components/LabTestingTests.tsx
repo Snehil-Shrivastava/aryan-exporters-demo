@@ -119,25 +119,25 @@ const LabTestingTests = () => {
             {/* Min width keeps the columns from squashing; removed at 1440p */}
             <div className="min-w-275 1440p:min-w-0">
               <div className="grid grid-cols-16 bg-brand-red px-6 py-2.5 rounded-lg">
-                <div className="uppercase text-white font-semibold tracking-wider col-span-5">
+                <div className="uppercase text-white font-semibold tracking-wider col-span-6">
                   <span>property</span>
                 </div>
                 <div className="uppercase text-white font-semibold tracking-wider col-span-5">
                   <span>test</span>
                 </div>
-                <div className="uppercase text-white font-semibold tracking-wider col-span-4">
+                <div className="uppercase text-white font-semibold tracking-wider col-span-5">
                   <span>method</span>
                 </div>
-                <div className="uppercase text-white font-semibold text-end tracking-wider col-span-2">
+                {/* <div className="uppercase text-white font-semibold text-end tracking-wider col-span-2">
                   <span>in scope</span>
-                </div>
+                </div> */}
               </div>
               {labTestingTestsData.map((data, index) => (
                 <div
                   key={index}
                   className="grid grid-cols-16 px-6 py-4 border-b border-b-neutral-300"
                 >
-                  <div className="font-bold col-span-5 flex flex-col">
+                  <div className="font-bold col-span-6 flex flex-col">
                     <span className="py-2.5">{data.property}</span>
                   </div>
                   <div className="col-span-5">
@@ -149,7 +149,7 @@ const LabTestingTests = () => {
                       ))}
                     </div>
                   </div>
-                  <div className="col-span-4">
+                  <div className="col-span-5">
                     <div className="flex flex-col gap-6">
                       {data.method.map((methodData, i) => (
                         <span key={i} className="py-2.5 opacity-80">
@@ -158,7 +158,7 @@ const LabTestingTests = () => {
                       ))}
                     </div>
                   </div>
-                  <div className="font-bold text-brand-red col-span-2">
+                  {/* <div className="font-bold text-brand-red col-span-2">
                     <div className="flex flex-col gap-6 items-end">
                       {data.test.map((_, i) => (
                         <div
@@ -169,7 +169,7 @@ const LabTestingTests = () => {
                         </div>
                       ))}
                     </div>
-                  </div>
+                  </div> */}
                 </div>
               ))}
             </div>

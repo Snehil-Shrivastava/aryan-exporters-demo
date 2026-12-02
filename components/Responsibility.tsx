@@ -59,6 +59,25 @@ const Responsibility = () => {
             </p>
           </div>
         </Link>
+        <Link href="/csr/#the temple" className="flex-1">
+          <div className="relative w-full aspect-12/6">
+            <Image
+              src={healthcare}
+              alt="healthcare"
+              fill
+              className="object-cover"
+            />
+          </div>
+          <div className="text-lg py-6">
+            <h3 className="font-bold text-base md:text-xl lg:text-2xl leading-relaxed">
+              Spirituality
+            </h3>
+            <p className="text-xs md:text-sm lg:text-base 2xl:text-lg leading-relaxed">
+              Lorem ipsum dolor sit amet consectetur adipiscing elit. Dolor sit
+              amet consectetur adipiscing elit quisque faucibus.
+            </p>
+          </div>
+        </Link>
       </div>
     </div>
   );

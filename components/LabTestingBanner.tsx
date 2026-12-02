@@ -1,16 +1,16 @@
 const bannerData = [
   {
-    title: "What people use us for",
+    title: "What people use us for?",
     description:
       "Qualifying a material before a production decision. Checking incoming material against a specification. Investigating a part that has failed in service. Running a finished part to a set number of cycles.",
   },
   {
-    title: "What we test",
+    title: "What we test?",
     description:
       "Natural and synthetic rubber, cast and thermoplastic polyurethane, thermoplastic elastomers, and rubber bonded to metal.",
   },
   {
-    title: "What you get back",
+    title: "What you get back?",
     description:
       "A report with the method, the conditions, the result, and the measurement uncertainty where it applies. Where the test is inside our accredited scope the report carries the NABL symbol. Where it is not, the report says so.",
   },

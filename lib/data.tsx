@@ -398,30 +398,30 @@ export const EngineeringProductsCategory: Category[] = [
 
 export const LeadershipData = [
   {
-    name: "Arun Bhatia",
+    name: "Mrs. Jiwan Bala Sood",
     designation: "Director",
     image: profileImg,
   },
   {
-    name: "Manu Bhatia",
+    name: "Mr. Arun Bhatia",
     designation: "Director",
     image: profileImg,
   },
   {
-    name: "Kathiraman",
+    name: "Mr. Manu Bhatia",
     designation: "Director",
     image: profileImg,
   },
-  {
-    name: "Maan Singh",
-    designation: "Development and testing",
-    image: profileImg,
-  },
-  {
-    name: "Fatima",
-    designation: "Certification, Trade Shows and Press",
-    image: profileImg,
-  },
+  // {
+  //   name: "Maan Singh",
+  //   designation: "Development and testing",
+  //   image: profileImg,
+  // },
+  // {
+  //   name: "Fatima",
+  //   designation: "Certification, Trade Shows and Press",
+  //   image: profileImg,
+  // },
 ];
 
 export const AboutAwardsData = [
@@ -1255,7 +1255,7 @@ export const CSRStoriesData = [
   {
     id: "community and healthcare",
     title: "community and healthcare",
-    header: "A clinic on the works site",
+    header: "A clinic at work",
     bodyTxt1:
       "There is a clinic on the works site. It gives free consultation and medicine to anyone who needs it, not only to people who work here. It is open six days a week and sees around 200 people a month.",
     bodyTxt2:
@@ -1265,7 +1265,7 @@ export const CSRStoriesData = [
   {
     id: "the temple",
     title: "the temple",
-    header: "The temple at the works",
+    header: "The temple at work",
     bodyTxt1:
       "There has been a temple on the works premises since [year]. It is open to everyone who works here and to anyone from the neighbourhood who wants to use it.",
     bodyTxt2:

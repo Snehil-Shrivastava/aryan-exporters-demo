@@ -3,6 +3,7 @@ import logo from "@/public/aryan_exporters_logo.svg";
 
 import linkedin from "@/public/images/linkedin.svg";
 import whatsapp from "@/public/images/whatsapp.svg";
+import Link from "next/link";
 
 const Footer = () => {
   return (
@@ -44,21 +45,24 @@ const Footer = () => {
           <div className="flex flex-col gap-15 max-md:flex-1 max-lg:gap-4">
             <h3 className="font-bold tracking-wide">Company</h3>
             <ul className="flex flex-col gap-4">
-              <li>
+              <Link href={"/about"}>
                 <span className="capitalize">about</span>
-              </li>
-              <li>
-                <span className="capitalize">projects</span>
-              </li>
-              <li>
-                <span className="capitalize">certifications</span>
-              </li>
-              <li>
-                <span className="capitalize">responsibility</span>
-              </li>
-              <li>
-                <span className="capitalize">careers</span>
-              </li>
+              </Link>
+              <Link href={"/capabilities"}>
+                <span className="capitalize">capabilities</span>
+              </Link>
+              <Link href={"/lab-testing"}>
+                <span className="capitalize">NABL lab testing</span>
+              </Link>
+              <Link href={"/success-stories"}>
+                <span className="capitalize">Success Stories</span>
+              </Link>
+              <Link href={"/csr"}>
+                <span className="capitalize">CSR</span>
+              </Link>
+              <Link href={"/resources"}>
+                <span className="capitalize">Resources</span>
+              </Link>
             </ul>
           </div>
           <div className="flex flex-col gap-15 max-md:flex-1 max-lg:gap-4 max-md:col-span-2">
@@ -78,18 +82,31 @@ const Footer = () => {
                   <p>New Delhi 110016, India</p>
                 </div>
               </div>
-              <div className="flex gap-8">
+              {/* <div className="flex gap-8">
                 <Image src={linkedin} alt="linkedin" />
                 <Image src={whatsapp} alt="whatsapp" />
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
       </div>
       <hr className="opacity-40" />
-      <p className="text-center pt-8 max-lg:py-4">
-        &copy; &nbsp; Aryan Exporters Private Limited
-      </p>
+      <div className="flex justify-between items-center pt-8 max-lg:py-4">
+        <p className="text-center">
+          &copy; &nbsp; Aryan Exporters Private Limited
+        </p>
+        <div className="flex justify-around items-center gap-10">
+          <Link href={"#"} className="hover:underline">
+            Terms and conditions
+          </Link>
+          <Link href={"#"} className="hover:underline">
+            Privacy policy
+          </Link>
+          <Link href={"#"} className="hover:underline">
+            Cookies policy
+          </Link>
+        </div>
+      </div>
     </div>
   );
 };

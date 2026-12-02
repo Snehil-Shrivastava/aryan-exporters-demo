@@ -11,9 +11,9 @@ const ResourcesHeader = ({
     <div className="flex gap-15 mb-25 max-lg:mb-10 items-stretch max-1440p:pt-1">
       <div className="flex flex-col gap-0 max-lg:gap-0 max-1440p:gap-6 w-full">
         <div>
-          <p className="text-2xl max-lg:text-lg font-medium mb-2">
+          {/* <p className="text-2xl max-lg:text-lg font-medium mb-2">
             {title || "Resources"}
-          </p>
+          </p> */}
           <h1 className="max-lg:text-3xl lg:max-1440p:text-5xl 1440p:text-6xl font-bold text-brand-red 1440p:leading-16">
             {header || "Press and events"}
           </h1>

@@ -26,7 +26,7 @@ const CSR = () => {
           className={index % 2 !== 0 ? "flex-row-reverse" : ""}
         />
       ))}
-      <div className="bg-[#f5f5f5]">
+      {/* <div className="bg-[#f5f5f5]">
         <div className="max-w-[1920px] mx-auto flex max-xl:flex-col max-lg:items-start max-xl:gap-8 gap-20 items-center max-xl:px-10 px-15 py-10">
           <div>
             <Image src={noteSVG} alt="" />
@@ -38,7 +38,7 @@ const CSR = () => {
             up.
           </p>
         </div>
-      </div>
+      </div> */}
       <StartConvo marginTop="mt-0" />
     </div>
   );

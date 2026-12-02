@@ -7,14 +7,14 @@ const Resources = () => {
     <div className="py-14 max-md:py-8 w-full font-montserrat">
       <div className="px-10 max-lg:px-4 max-w-[1920px] mx-auto w-full md:max-lg:pb-25">
         <ResourcesHeader
-          header="Downloads"
+          header="Resources Download"
           description="Everything a buyer or an auditor is likely to ask for, in one place, without a form in front of it."
         />
       </div>
       <div className="bg-[#f5f5f5]">
         <DownloadFiles />
       </div>
-      <div className="px-10 max-lg:px-4 max-w-[1920px] mx-auto w-full pt-15 pb-15">
+      {/* <div className="px-10 max-lg:px-4 max-w-[1920px] mx-auto w-full pt-15 pb-15">
         <div className="flex max-lg:flex-col gap-30 max-lg:gap-20 max-md:pt-15">
           <div className="flex flex-col justify-center items-start flex-1">
             <h4 className="uppercase font-medium tracking-[12px] max-lg:text-sm">
@@ -29,8 +29,8 @@ const Resources = () => {
             </p>
           </div>
         </div>
-      </div>
-      <StartConvo />
+      </div> */}
+      <StartConvo marginTop="mt-0" />
     </div>
   );
 };
