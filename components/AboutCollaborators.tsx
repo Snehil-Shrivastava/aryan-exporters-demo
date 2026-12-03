@@ -33,17 +33,15 @@ const AboutCollaborators = ({
                   src={collaborator.img}
                   alt={`logo`}
                   className={`object-contain filter transition-all duration-300 ${
-                    ["banaraslocomotive", "nalco"].includes(collaborator.id)
+                    [
+                      "banaraslocomotive",
+                      "aanjaneyrailpvtltd",
+                      "electromagneticfoundrygujrat",
+                      "jupiterwagons",
+                      "orientsteel",
+                    ].includes(collaborator.id)
                       ? "scale-160"
-                      : [
-                            "moderncoachfactory",
-                            "integratedcoachfactory",
-                            "indiannavy",
-                            "patialalocomotiveworks",
-                            "chitaranjanlocomotive",
-                          ].includes(collaborator.id)
-                        ? "scale-120"
-                        : ""
+                      : "scale-120"
                   }`}
                   fill
                   sizes="(min-width: 1024px) 15vw, (min-width: 640px) 220px, 180px"
