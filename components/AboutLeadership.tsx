@@ -14,13 +14,13 @@ const AboutLeadership = () => {
           <span>The management team</span>
         </p>
       </div>
-      <div className="grid grid-cols-5 max-lg:grid-cols-2 lg:max-xl:grid-cols-3 gap-x-30 max-xl:gap-10 py-15 items-center justify-center">
+      <div className="grid grid-cols-3 max-sm:grid-cols-1 sm:max-lg:grid-cols-2 gap-x-30 max-xl:gap-10 py-15 items-center justify-center">
         {leadership.map((leader, index) => (
           <div
             key={index}
             className="flex-1 flex flex-col items-center justify-stretch gap-6"
           >
-            <div className="relative w-full h-full max-w-52 rounded-4xl overflow-hidden">
+            <div className="relative w-full h-full max-w-60 rounded-4xl overflow-hidden">
               <Image src={leader.image} alt="" />
             </div>
             <div className="text-center">

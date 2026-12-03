@@ -60,8 +60,13 @@ const LabTestingHeader = () => {
             </p>
           </div>
         </div>
-        <div className="flex-1 overflow-hidden rounded-xl  aspect-3/2">
-          <Image src={labTestingHeader} alt="" className="rounded-xl" />
+        <div className="flex-1 overflow-hidden rounded-xl relative aspect-3/2">
+          <Image
+            src={labTestingHeader}
+            alt=""
+            fill
+            className="rounded-xl object-cover"
+          />
         </div>
       </div>
     </>

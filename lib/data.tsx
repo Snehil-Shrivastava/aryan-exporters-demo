@@ -4,7 +4,9 @@ import airSpring from "@/public/images/bogie_air_spring.png";
 import slideBearer from "@/public/images/bogie_slide_bearer.png";
 import suspensionBush from "@/public/images/bogie_suspension_bush.png";
 
-import profileImg from "@/public/images/ProfilePlaceholder.png";
+import arunbhatiaprofileImg from "@/public/images/profiles/arunbhatia.png";
+import manubhatiaprofileImg from "@/public/images/profiles/manubhatia.png";
+import jinwabalasoodprofileImg from "@/public/images/profiles/jiwanbalasood.png";
 
 import isoImg from "@/public/images/ISO 9002 (copy).png";
 import irisImg from "@/public/images/Iris 1 (copy).png";
@@ -151,6 +153,9 @@ import worksTool from "@/public/works_tooling.svg";
 import environmentImg from "@/public/images/CSR_environment.png";
 import communityImg from "@/public/images/CSR_community.png";
 import templeImg from "@/public/images/CSR_temple.png";
+
+import zedcertificateImg from "@/public/images/zedcertified.png";
+import etindustrychangemakersImg from "@/public/images/et_industry_change_makers.png";
 
 type ProductItem = {
   name: string;
@@ -400,17 +405,17 @@ export const LeadershipData = [
   {
     name: "Mrs. Jiwan Bala Sood",
     designation: "Director",
-    image: profileImg,
+    image: jinwabalasoodprofileImg,
   },
   {
     name: "Mr. Arun Bhatia",
     designation: "Director",
-    image: profileImg,
+    image: arunbhatiaprofileImg,
   },
   {
     name: "Mr. Manu Bhatia",
     designation: "Director",
-    image: profileImg,
+    image: manubhatiaprofileImg,
   },
   // {
   //   name: "Maan Singh",
@@ -456,6 +461,53 @@ export const AboutAwardsData = [
     image: msme2010lImg,
   },
 ];
+
+export const AboutAwadsandCertificatesData = {
+  certificates: [
+    {
+      title: "ISO 9001:2015",
+      description:
+        "DNV, certificate C899464. First certified 18 May 1999. Current validity 18 May 2026 to 17 May 2029.",
+      image: isoImg,
+    },
+    {
+      title: "IRIS Certification",
+      description:
+        "DNV Business Assurance India, register C545422. Valid 4 August 2025 to 3 August 2028. Business category rolling stock.",
+      image: irisImg,
+    },
+    {
+      title: "NABL accreditation",
+      description:
+        "ISO/IEC 17025:2017 for the laboratory division at the works. Certificate NABLT0726UP18835, issued 29 July 2026, valid to 28 July 2030.",
+      image: nablImg,
+    },
+    {
+      title: "ZED Certified",
+      description: "",
+      image: zedcertificateImg,
+    },
+  ],
+  awards: [
+    {
+      title: "MSME National Awards 2009",
+      description:
+        "Ministry of Micro, Small and Medium Enterprises. Special Recognition Award for outstanding entrepreneurship, to Shri Ravi Sood.",
+      image: msme2009lImg,
+    },
+    {
+      title: "MSME National Awards 2010",
+      description:
+        "Ministry of Micro, Small and Medium Enterprises. Special Recognition Award for research and development.",
+      image: msme2010lImg,
+    },
+    {
+      title: "ET Industry Change Makers",
+      description: "",
+      image: etindustrychangemakersImg,
+    },
+  ],
+};
 
 export const Collaborators = [
   {
