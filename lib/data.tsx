@@ -30,35 +30,56 @@ import kunwar from "@/public/images/partners/Kunwar Engineers Pvt Ltd.png";
 import royalispat from "@/public/images/partners/Royal Ispat Udyog.png";
 import sadhuforging from "@/public/images/partners/sadhu forging limited.png";
 
-import aanjaneyrailpvtltd from "@/public/images/customers/Aanjaney Rail Private Limited.webp";
-import banaraslocomotive from "@/public/images/customers/Banaras Locomotive Power.webp";
-import beml from "@/public/images/customers/BEML- stands for Bharat Earth Movers Limite.webp";
-import bhel from "@/public/images/customers/BHEL – Bharat Heavy.webp";
-import brandalloys from "@/public/images/customers/Brand Alloys Pvt. Ltd.- Koklata.webp";
-import chitaranjanlocomotive from "@/public/images/customers/Chitranjan Locomotive Power.webp";
-import bhilaiengworks from "@/public/images/customers/Bhilai Engineering Works - Bhilai.webp";
-import electromagneticfoundrygujrat from "@/public/images/customers/Electromagnetic Foundry - Vadodara Gujarat.webp";
-import melbrowengworkspvtltd from "@/public/images/customers/Melbrow Engineering Works Pvt Ltd - Kolkata.webp";
-import indiandefence from "@/public/images/customers/Ministry of Defence.webp";
-import indiannavy from "@/public/images/customers/Indian Navy.webp";
-import indianrailways from "@/public/images/customers/Zonal railways.webp";
-import integratedcoachfactory from "@/public/images/customers/Integral Coach Factory.webp";
-import jupiterwagons from "@/public/images/customers/Jupiter Wagons Limited.webp";
-import moderncoachfactory from "@/public/images/customers/Modern Coach Factory.webp";
-import patialalocomotiveworks from "@/public/images/customers/Patiala Locomotive Power.webp";
-import railcoachfactory from "@/public/images/customers/Rail Coach Factory.webp";
-import texmacorailraipur from "@/public/images/customers/Texmaco Rail & Engineering Ltd - Raipur Chhattisgarh.webp";
-import texmacorailkolkata from "@/public/images/customers/Texmaco Rail & Engineering Ltd.  Kolkata.webp";
-import titagarhrailsystem from "@/public/images/customers/Titagarh Rail Systems Limited.webp";
-import nfforgings from "@/public/images/customers/N F Forgings Pvt Ltd-Kolkata.webp";
-import ntpc from "@/public/images/customers/NTPC.webp";
-import ongc from "@/public/images/customers/ONGC– Oil and Natural Gas Corporation.webp";
-import orientsteel from "@/public/images/customers/Orient Steel Company Ltd in Liluah, Howrah.webp";
-import orientalfoundry from "@/public/images/customers/Oriental Foundry Pvt Ltd in Chopadva, Bhachau.webp";
-import rvcasting from "@/public/images/customers/R V Casting & Engineering.webp";
-import ranekaindustries from "@/public/images/customers/Raneka Industries Ltd. in Indore.webp";
-import kedarmetalfoundries from "@/public/images/customers/Shree Kedar Metal Foundries Private Limited-Pune.webp";
-import sienaeng from "@/public/images/customers/Siena Engineering Pvt. Ltd, Indore.webp";
+import aanjaneyrailpvtltd from "@/public/images/customers/temp/Aanjaney Rail Private Limited.webp";
+import banaraslocomotive2 from "@/public/images/customers/temp/Banaras Locomotive Power.webp";
+import beml2 from "@/public/images/customers/temp/BEML- stands for Bharat Earth Movers Limite.webp";
+import bhel2 from "@/public/images/customers/temp/BHEL – Bharat Heavy.webp";
+import brandalloys2 from "@/public/images/customers/temp/Brand Alloys Pvt. Ltd.- Koklata.webp";
+import chitaranjanlocomotive2 from "@/public/images/customers/temp/Chitranjan Locomotive Power.webp";
+import bhilaiengworks from "@/public/images/customers/temp/Bhilai Engineering Works - Bhilai.webp";
+import electromagneticfoundrygujrat from "@/public/images/customers/temp/Electromagnetic Foundry - Vadodara Gujarat.webp";
+import melbrowengworkspvtltd from "@/public/images/customers/temp/Melbrow Engineering Works Pvt Ltd - Kolkata.webp";
+import indiandefence2 from "@/public/images/customers/temp/Ministry of Defence.webp";
+import indiannavy2 from "@/public/images/customers/temp/Indian Navy.webp";
+import indianrailways2 from "@/public/images/customers/temp/Zonal railways.webp";
+import integratedcoachfactory2 from "@/public/images/customers/temp/Integral Coach Factory.webp";
+import jupiterwagons2 from "@/public/images/customers/temp/Jupiter Wagons Limited.webp";
+import moderncoachfactory2 from "@/public/images/customers/temp/Modern Coach Factory.webp";
+import patialalocomotiveworks2 from "@/public/images/customers/temp/Patiala Locomotive Power.webp";
+import railcoachfactory2 from "@/public/images/customers/temp/Rail Coach Factory.webp";
+import texmacorailraipur from "@/public/images/customers/temp/Texmaco Rail & Engineering Ltd - Raipur Chhattisgarh.webp";
+import texmacorailkolkata from "@/public/images/customers/temp/Texmaco Rail & Engineering Ltd.  Kolkata.webp";
+import titagarhrailsystem2 from "@/public/images/customers/temp/Titagarh Rail Systems Limited.webp";
+import nfforgings from "@/public/images/customers/temp/N F Forgings Pvt Ltd-Kolkata.webp";
+import ntpc from "@/public/images/customers/temp/NTPC.webp";
+import ongc from "@/public/images/customers/temp/ONGC– Oil and Natural Gas Corporation.webp";
+import orientsteel from "@/public/images/customers/temp/Orient Steel Company Ltd in Liluah, Howrah.webp";
+import orientalfoundry from "@/public/images/customers/temp/Oriental Foundry Pvt Ltd in Chopadva, Bhachau.webp";
+import rvcasting from "@/public/images/customers/temp/R V Casting & Engineering.webp";
+import ranekaindustries from "@/public/images/customers/temp/Raneka Industries Ltd. in Indore.webp";
+import kedarmetalfoundries from "@/public/images/customers/temp/Shree Kedar Metal Foundries Private Limited-Pune.webp";
+import sienaeng from "@/public/images/customers/temp/Siena Engineering Pvt. Ltd, Indore.webp";
+
+import banaraslocomotive from "@/public/images/customers/Banaras Locomotive Works.png";
+import beml from "@/public/images/customers/BEML.png";
+import bhel from "@/public/images/customers/BHEL.png";
+import brandalloys from "@/public/images/customers/Brand Alloys Limited.png";
+import chitaranjanlocomotive from "@/public/images/customers/Chitaranjan Locomotive Works.png";
+import indiandefence from "@/public/images/customers/Indian Defense.png";
+import indiannavy from "@/public/images/customers/Indian Navy.png";
+import indianrailways from "@/public/images/customers/Indian Railways.jpg";
+import integratedcoachfactory from "@/public/images/customers/Integrated Coach Factory.png";
+import jupiterwagons from "@/public/images/customers/Jupiter Wagons.png";
+import lnt from "@/public/images/customers/L&T.png";
+import mazagoandock from "@/public/images/customers/Mazagoan Dock.webp";
+import moderncoachfactory from "@/public/images/customers/Modern Coach Factory.png";
+import nalco from "@/public/images/customers/NALCO.png";
+import patialalocomotiveworks from "@/public/images/customers/Patiala Locomotive Works.png";
+import railcoachfactory from "@/public/images/customers/Rail Coach Factory.png";
+import rdso from "@/public/images/customers/RDSO Logo.png";
+import rdso2 from "@/public/images/customers/RDSO.png";
+import texmacorail from "@/public/images/customers/Texmaco Rail and Engineering.png";
+import titagarhrailsystem from "@/public/images/customers/Titagarh Rail System.png";
 
 // --- Conventional Coach (ICF) ---
 import airspringassembly from "@/public/images/Products for Website/Bogie/Conventional Coach (ICF)/Air spring assembly, EMU, DMU and mainline.png";
@@ -574,20 +595,16 @@ export const Partners = [
 
 export const Customers = [
   {
-    id: "aanjaneyrailpvtltd",
-    img: aanjaneyrailpvtltd,
-  },
-  {
     id: "banaraslocomotive",
-    img: banaraslocomotive,
+    img: banaraslocomotive2,
   },
   {
     id: "beml",
-    img: beml,
+    img: beml2,
   },
   {
     id: "bhel",
-    img: bhel,
+    img: bhel2,
   },
   {
     id: "bhilaiengworks",
@@ -595,11 +612,11 @@ export const Customers = [
   },
   {
     id: "brandalloys",
-    img: brandalloys,
+    img: brandalloys2,
   },
   {
     id: "chitaranjanlocomotive",
-    img: chitaranjanlocomotive,
+    img: chitaranjanlocomotive2,
   },
   {
     id: "electromagneticfoundrygujrat",
@@ -607,15 +624,15 @@ export const Customers = [
   },
   {
     id: "indiannavy",
-    img: indiannavy,
+    img: indiannavy2,
   },
   {
     id: "integratedcoachfactory",
-    img: integratedcoachfactory,
+    img: integratedcoachfactory2,
   },
   {
     id: "jupiterwagons",
-    img: jupiterwagons,
+    img: jupiterwagons2,
   },
   {
     id: "melbrowengworkspvtltd",
@@ -623,11 +640,11 @@ export const Customers = [
   },
   {
     id: "indiandefence",
-    img: indiandefence,
+    img: indiandefence2,
   },
   {
     id: "moderncoachfactory",
-    img: moderncoachfactory,
+    img: moderncoachfactory2,
   },
   {
     id: "nfforgings",
@@ -651,7 +668,7 @@ export const Customers = [
   },
   {
     id: "patialalocomotiveworks",
-    img: patialalocomotiveworks,
+    img: patialalocomotiveworks2,
   },
   {
     id: "rvcasting",
@@ -659,7 +676,7 @@ export const Customers = [
   },
   {
     id: "railcoachfactory",
-    img: railcoachfactory,
+    img: railcoachfactory2,
   },
   {
     id: "ranekaindustries",
@@ -668,6 +685,10 @@ export const Customers = [
   {
     id: "kedarmetalfoundries",
     img: kedarmetalfoundries,
+  },
+  {
+    id: "aanjaneyrailpvtltd",
+    img: aanjaneyrailpvtltd,
   },
   {
     id: "sienaeng",
@@ -683,131 +704,95 @@ export const Customers = [
   },
   {
     id: "titagarhrailsystem",
-    img: titagarhrailsystem,
+    img: titagarhrailsystem2,
   },
   {
     id: "zonalrailways",
-    img: indianrailways,
+    img: indianrailways2,
   },
 ];
 
 export const OurPartnersLogos = {
   customers: [
     {
-      name: "aanjaneyrailpvtltd",
-      img: aanjaneyrailpvtltd,
-    },
-    {
-      name: "banaraslocomotive",
       img: banaraslocomotive,
+      name: "banaraslocomotive",
     },
     {
-      name: "beml",
       img: beml,
+      name: "beml",
     },
     {
-      name: "bhel",
       img: bhel,
+      name: "bhel",
     },
     {
-      name: "bhilaiengworks",
-      img: bhilaiengworks,
-    },
-    {
-      name: "brandalloys",
       img: brandalloys,
+      name: "brandalloys",
     },
     {
-      name: "chitaranjanlocomotive",
       img: chitaranjanlocomotive,
+      name: "chitaranjanlocomotive",
     },
     {
-      name: "electromagneticfoundrygujrat",
-      img: electromagneticfoundrygujrat,
-    },
-    {
-      name: "indiannavy",
-      img: indiannavy,
-    },
-    {
-      name: "integratedcoachfactory",
-      img: integratedcoachfactory,
-    },
-    {
-      name: "jupiterwagons",
-      img: jupiterwagons,
-    },
-    {
-      name: "melbrowengworkspvtltd",
-      img: melbrowengworkspvtltd,
-    },
-    {
-      name: "indiandefence",
       img: indiandefence,
+      name: "indiandefence",
     },
     {
-      name: "moderncoachfactory",
-      img: moderncoachfactory,
+      img: indiannavy,
+      name: "indiannavy",
     },
     {
-      name: "nfforgings",
-      img: nfforgings,
-    },
-    {
-      name: "ntpc",
-      img: ntpc,
-    },
-    {
-      name: "ongc",
-      img: ongc,
-    },
-    {
-      name: "orientsteel",
-      img: orientsteel,
-    },
-    {
-      name: "orientalfoundry",
-      img: orientalfoundry,
-    },
-    {
-      name: "patialalocomotiveworks",
-      img: patialalocomotiveworks,
-    },
-    {
-      name: "rvcasting",
-      img: rvcasting,
-    },
-    {
-      name: "railcoachfactory",
-      img: railcoachfactory,
-    },
-    {
-      name: "ranekaindustries",
-      img: ranekaindustries,
-    },
-    {
-      name: "kedarmetalfoundries",
-      img: kedarmetalfoundries,
-    },
-    {
-      name: "sienaeng",
-      img: sienaeng,
-    },
-    {
-      name: "texmacorailraipur",
-      img: texmacorailraipur,
-    },
-    {
-      name: "texmacorailkolkata",
-      img: texmacorailkolkata,
-    },
-    {
-      name: "titagarhrailsystem",
-      img: titagarhrailsystem,
-    },
-    {
-      name: "zonalrailways",
       img: indianrailways,
+      name: "indianrailways",
+    },
+    {
+      img: integratedcoachfactory,
+      name: "integratedcoachfactory",
+    },
+    {
+      img: jupiterwagons,
+      name: "jupiterwagons",
+    },
+    {
+      img: lnt,
+      name: "lnt",
+    },
+    {
+      img: mazagoandock,
+      name: "mazagoandock",
+    },
+    {
+      img: moderncoachfactory,
+      name: "moderncoachfactory",
+    },
+    {
+      img: nalco,
+      name: "nalco",
+    },
+    {
+      img: patialalocomotiveworks,
+      name: "patialalocomotiveworks",
+    },
+    {
+      img: railcoachfactory,
+      name: "railcoachfactory",
+    },
+    {
+      img: rdso,
+      name: "rdso",
+    },
+    {
+      img: rdso2,
+      name: "rdso2",
+    },
+    {
+      img: texmacorail,
+      name: "texmacorail",
+    },
+    {
+      img: titagarhrailsystem,
+      name: "titagarhrailsystem",
     },
   ],
   technology: [
