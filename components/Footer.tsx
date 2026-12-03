@@ -28,18 +28,24 @@ const Footer = () => {
           <div className="flex flex-col gap-15 max-md:flex-1 max-lg:gap-4">
             <h3 className="font-bold tracking-wide">Solutions</h3>
             <ul className="flex flex-col gap-4">
-              <li>
-                <span>By application</span>
-              </li>
-              <li>
-                <span>By challenges</span>
-              </li>
-              <li>
-                <span>Capabilities</span>
-              </li>
-              <li>
-                <span>How we work</span>
-              </li>
+              <Link href={"/solutions/bogie"}>
+                <span>Railway Bogie</span>
+              </Link>
+              <Link href={"/solutions/defence"}>
+                <span>Defence</span>
+              </Link>
+              <Link href={"/solutions/electrical-components"}>
+                <span>Electrical Components</span>
+              </Link>
+              <Link href={"/solutions/power-electronics"}>
+                <span>Power Electronics</span>
+              </Link>
+              <Link href={"/solutions/smart-embedded-systems"}>
+                <span>Smart Embedded Systems</span>
+              </Link>
+              <Link href={"/solutions/engineering-products"}>
+                <span>Engineering Products</span>
+              </Link>
             </ul>
           </div>
           <div className="flex flex-col gap-15 max-md:flex-1 max-lg:gap-4">
