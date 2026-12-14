@@ -186,10 +186,14 @@ import templeImg from "@/public/images/CSR_temple.png";
 
 import zedcertificateImg from "@/public/images/zedcertified.png";
 import etindustrychangemakersImg from "@/public/images/et_industry_change_makers.png";
+import { ReactNode } from "react";
 
 type ProductItem = {
   name: string;
-  image: StaticImageData;
+  modalHeading?: string;
+  description?: string;
+  image: StaticImageData | string;
+  details?: ReactNode;
 };
 
 type Category = {
@@ -205,101 +209,896 @@ export const BogieCategory: Category[] = [
     items: [
       {
         name: "Air spring assembly, EMU, DMU and mainline",
-        image: airspringassembly,
+        modalHeading: "180 kN Air Spring Assembly",
+        // image: airspringassembly,
+        image: airspring180,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>High-capacity motor coaches (EMU, DMU, MEMU).</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">RDSO Color Code:</p>
+              <p>Grey (RAL 7024),</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Compatible Bogie Type:</p>
+              <p>Conventional ICF type bogies.</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Operating Specs:</p>
+              <p>
+                Max working pressure: 6 kg/cm²; Bursting strength: 30 kg/cm²;
+                Speed limit: up to 160 kmph; 1-million-cycle endurance test.
+              </p>
+            </li>
+          </>
+        ),
       },
-      { name: "140 kN air spring", image: airspring140 },
-      { name: "160 kN air spring", image: airspring160 },
-      { name: "180 kN air spring", image: airspring180 },
       {
-        name: "Upper and lower polyurethane rubber washer",
-        image: polyurethanerubberwasher,
+        name: "140 kN air spring",
+        modalHeading: "140 kN Air Spring Assembly",
+        image: airspring140,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Mainline, Rajdhani, and standard MEMU coaches.</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">RDSO Color Code:</p>
+              <p>Red (RAL 3024),</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Compatible Bogie Type:</p>
+              <p>Conventional ICF type bogies.</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Operating Specs:</p>
+              <p>
+                Max working pressure: 6 kg/cm²; Bursting strength: 30 kg/cm²;
+                Speed limit: up to 160 kmph; 1-million-cycle endurance test.
+              </p>
+            </li>
+          </>
+        ),
       },
-      { name: "Silent block for anchor link", image: silentblockanchorlink },
-      { name: "Silent block for centre pivot", image: silentblockcentrepivot },
       {
-        name: "High capacity side buffer rubber pad",
-        image: sidebufferrubberpad,
+        name: "160 kN air spring",
+        modalHeading: "160 kN Air Spring Assembly",
+        image: airspring160,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Higher-capacity LHB and Vande Bharat coaches.</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">RDSO Color Code:</p>
+              <p>Blue (RAL 5012)</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Compatible Bogie Type:</p>
+              <p>FIAT (Y-frame) or V-frame bogies.</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Operating Specs:</p>
+              <p>
+                Max working pressure: 6 kg/cm²; Bursting strength: 30 kg/cm²;
+                Speed limit: up to 160 kmph; 1-million-cycle endurance test.
+              </p>
+            </li>
+          </>
+        ),
       },
-      { name: "Wearing piece, TPU", image: wearingpiecetpu },
+      // { name: "180 kN air spring", image: airspring180 },
+      // {
+      //   name: "Upper and lower polyurethane rubber washer",
+      //   image: polyurethanerubberwasher,
+      // },
+      // { name: "Silent block for anchor link", image: silentblockanchorlink },
+      // { name: "Silent block for centre pivot", image: silentblockcentrepivot },
+      // {
+      //   name: "High capacity side buffer rubber pad",
+      //   image: sidebufferrubberpad,
+      // },
+      // { name: "Wearing piece, TPU", image: wearingpiecetpu },
       {
         name: "1225 kgm rubber spring pad, side buffer",
+        modalHeading: "High Capacity Side Buffer Rubber pads",
         image: rubberspringpad1225,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used in side buffers of ICF types of coaches</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">High capacity more than 1225 kgm.</p>
+              {/* <p>Red (RAL 3024),</p> */}
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Very high damping capacity resulting minimum damaged of buffer
+                assembly component
+              </p>
+              {/* <p>Conventional ICF type bogies.</p> */}
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                High protection of coach under frame members
+              </p>
+              {/* <p>
+                Max working pressure: 6 kg/cm²; Bursting strength: 30 kg/cm²;
+                Speed limit: up to 160 kmph; 1-million-cycle endurance test.
+              </p> */}
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Ability to with scan high impacts at higher shunting speed
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Unique design no rubber to rubber contract
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Easy installation and zero maintenance
+              </p>
+            </li>
+          </>
+        ),
       },
-      { name: "1000 kgm rubber spring, side buffer", image: rubberspring1000 },
-      { name: "Centre pivot bush", image: centrepivotbush },
-      { name: "Centre pivot washer", image: centrepivotwasher },
-      { name: "Rubber pad", image: rubberpad },
-      { name: "Side bumper", image: sidebumper },
-      { name: "Metal bonded side buffer pad", image: metalbondedsidebufferpad },
-      { name: "Elastic ring", image: elasticring },
-      { name: "Spheribloc", image: spheribloc },
+      // { name: "1000 kgm rubber spring, side buffer", image: rubberspring1000 },
+      // { name: "Centre pivot bush", image: centrepivotbush },
+      // { name: "Centre pivot washer", image: centrepivotwasher },
+      // { name: "Rubber pad", image: rubberpad },
+      // { name: "Side bumper", image: sidebumper },
+      // { name: "Metal bonded side buffer pad", image: metalbondedsidebufferpad },
+      // { name: "Elastic ring", image: elasticring },
+      // { name: "Spheribloc", image: spheribloc },
     ],
   },
   {
     id: "lhb-fiat",
     label: "LHB and Fiat Bogie",
     items: [
-      { name: "Silent block for roll link", image: silentblockrolllink },
+      // { name: "Silent block for roll link", image: silentblockrolllink },
+      // {
+      //   name: "Elastic connection for Fiat bogies",
+      //   image: elasticconnectionfiat,
+      // },
       {
-        name: "Elastic connection for Fiat bogies",
-        image: elasticconnectionfiat,
+        name: "Axle box pivot bush",
+        modalHeading: "Rubber to Metal bonded kits",
+        image: axleboxpivotbush,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used in the coaches</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Ability to endure load under oscillating condition and during
+                rotary movements
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                No damage rubber due to excessively large rotary movement due to
+                unique design
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Provide noiseless and comfortable riding of coaches
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Easy to install and almost zero maintenance
+              </p>
+            </li>
+          </>
+        ),
       },
-      { name: "Axle box pivot bush", image: axleboxpivotbush },
-      { name: "Ball joint for traction lever", image: balljointtractionlever },
-      { name: "Ball joint, roll link", image: balljointrolllink },
+      {
+        name: "Ball joint for traction lever",
+        modalHeading: "Rubber to Metal bonded kits",
+        image: balljointtractionlever,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used in the coaches</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Ability to endure load under oscillating condition and during
+                rotary movements
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                No damage rubber due to excessively large rotary movement due to
+                unique design
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Provide noiseless and comfortable riding of coaches
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Easy to install and almost zero maintenance
+              </p>
+            </li>
+          </>
+        ),
+      },
+      {
+        name: "Ball joint, roll link",
+        modalHeading: "Rubber to Metal bonded kits",
+        image: balljointrolllink,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used in the coaches</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Ability to endure load under oscillating condition and during
+                rotary movements
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                No damage rubber due to excessively large rotary movement due to
+                unique design
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Provide noiseless and comfortable riding of coaches
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Easy to install and almost zero maintenance
+              </p>
+            </li>
+          </>
+        ),
+      },
       {
         name: "Traction centre elastic joint",
+        modalHeading: "Rubber to Metal bonded kits",
         image: tractioncentreelasticjoint,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used in the coaches</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Ability to endure load under oscillating condition and during
+                rotary movements
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                No damage rubber due to excessively large rotary movement due to
+                unique design
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Provide noiseless and comfortable riding of coaches
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Easy to install and almost zero maintenance
+              </p>
+            </li>
+          </>
+        ),
       },
-      { name: "Traction rod bush", image: tractionrodbush },
-      { name: "Lateral bump stop", image: lateralbumpstop },
-      { name: "Primary bump stop", image: primarybumpstop },
       {
-        name: "Bump stop, primary suspension",
-        image: bumpstopprimarysuspension,
+        name: "Traction rod bush",
+        modalHeading: "Rubber to Metal bonded kits",
+        image: tractionrodbush,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used in the coaches</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Ability to endure load under oscillating condition and during
+                rotary movements
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                No damage rubber due to excessively large rotary movement due to
+                unique design
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Provide noiseless and comfortable riding of coaches
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Easy to install and almost zero maintenance
+              </p>
+            </li>
+          </>
+        ),
       },
-      { name: "Primary suspension bush", image: primarysuspensionbush },
-      { name: "Rubber spring", image: rubberspring },
+      {
+        name: "Lateral bump stop",
+        modalHeading: "Rubber to Metal bonded kits",
+        image: lateralbumpstop,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used in the coaches</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Ability to endure load under oscillating condition and during
+                rotary movements
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                No damage rubber due to excessively large rotary movement due to
+                unique design
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Provide noiseless and comfortable riding of coaches
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Easy to install and almost zero maintenance
+              </p>
+            </li>
+          </>
+        ),
+      },
+      {
+        name: "Primary bump stop",
+        modalHeading: "Rubber to Metal bonded kits",
+        image: primarybumpstop,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used in the coaches</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Ability to endure load under oscillating condition and during
+                rotary movements
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                No damage rubber due to excessively large rotary movement due to
+                unique design
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Provide noiseless and comfortable riding of coaches
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Easy to install and almost zero maintenance
+              </p>
+            </li>
+          </>
+        ),
+      },
+      // {
+      //   name: "Bump stop, primary suspension",
+      //   image: bumpstopprimarysuspension,
+      // },
+      {
+        name: "Primary suspension bush",
+        modalHeading: "Rubber to Metal bonded kits",
+        image: primarysuspensionbush,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used in the coaches</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Ability to endure load under oscillating condition and during
+                rotary movements
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                No damage rubber due to excessively large rotary movement due to
+                unique design
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Provide noiseless and comfortable riding of coaches
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Easy to install and almost zero maintenance
+              </p>
+            </li>
+          </>
+        ),
+      },
+      {
+        name: "Rubber spring",
+        modalHeading: "Rubber to Metal bonded kits",
+        image: rubberspring,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used in the coaches</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Ability to endure load under oscillating condition and during
+                rotary movements
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                No damage rubber due to excessively large rotary movement due to
+                unique design
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Provide noiseless and comfortable riding of coaches
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Easy to install and almost zero maintenance
+              </p>
+            </li>
+          </>
+        ),
+      },
     ],
   },
   {
     id: "freight-wagon",
     label: "Freight Wagon",
     items: [
-      { name: "Constant contact side bearer pad, 22 t", image: ccsbpad22t },
-      { name: "Constant contact side bearer pad, 25 t", image: ccsbpad25t },
-      { name: "Elastomeric pad", image: elastomericpad },
+      {
+        name: "Constant contact side bearer pad, 22 t",
+        modalHeading:
+          "Constant Contact Side Bearer Pad for Casnub Bogies and BOXN Wagons",
+        image: ccsbpad22t,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>
+                Used in bogies in place of conventional Side Bearer pad based on
+                bonded metal and rubber.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                High vertical energy absorption and excellent control of riding
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                No bonding, unique design with out bonding, only polyurethane
+                based rings in between metal plates hence no chance of bond
+                failure resulting very high service life.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                High load bearing capacity with high reliability
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Reduction in wear of Housing and Bogie Centre Pivot
+              </p>
+            </li>
+          </>
+        ),
+      },
+      {
+        name: "Constant contact side bearer pad, 25 t",
+        image: ccsbpad25t,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Varient 'A':</p>
+              <p>
+                Pre load (Kg) - 1750± 0200 (Generally applicable for wagons
+                having empty body weight up to 9.4t)
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Varient 'B'</p>
+              <p>
+                Pre load (Kg) - 2000± 0250 (Generally applicable for wagons
+                having empty body weight between 9.4t to 12.7t)
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Varient 'C'</p>
+              <p>Pre load (Kg) - 2700± 0300</p>
+            </li>
+          </>
+        ),
+      },
+      {
+        name: "Elastomeric pad",
+        modalHeading:
+          "Injection Moulded Modified Elastomeric pad for Casnub bogies and BOXN wagons",
+        image: elastomericpad,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used for self steering & other freight car bogies</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Reduced lateral force</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Accommodate motion with out wear</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Reduced wheel wear</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Eliminate adopter crown wear</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Capable of withstanding varying temperature & weather condition
+                without loosing the functional properties
+              </p>
+            </li>
+          </>
+        ),
+      },
       {
         name: "Modified design PU elastomeric pad",
+        modalHeading: "Modefied Elastomeric Pad For High Speed Bogies",
         image: modifiedpuelastomericpad,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>Used in high speed, self steering freight car bogies.</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Cushion high frequency transients originating in the wheel rail
+                interface
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Accommodate adequate lateral motion reducing load & wear between
+                flange & rail
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Eliminate adopter crown wear</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Accommodate longitudinal motion without damage
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Independent stiffness in all the direction lateral longitudinal
+                & vertical
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Highly wear resistance polyurethane based side pad to
+                accommodate and to control damaging lateral load during running
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">very high reliability</p>
+            </li>
+          </>
+        ),
       },
-      { name: "Improved side bearer pad", image: improvedsidebearerpad },
+      // { name: "Improved side bearer pad", image: improvedsidebearerpad },
     ],
   },
   {
     id: "locomotive",
     label: "Locomotive",
     items: [
-      { name: "Motor suspension bush", image: motorsuspensionbush },
-      { name: "Motor suspension pad", image: motorsuspensionpad },
-      { name: "Long life side buffer, locomotives", image: longlifesidebuffer },
-      { name: "Rubber spring, EMD", image: rubberspringemd },
-      { name: "Spring pad, TPU", image: springpadtpu },
+      {
+        name: "Spheribloc",
+        image: motorsuspensionbush,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Ability to endure load under oscillating condition and during
+                rotary movements
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                No damage rubber due to excessively large rotary movement due to
+                unique design
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Provide noiseless and comfortable riding of coaches
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Easy to install and almost zero maintenance
+              </p>
+            </li>
+          </>
+        ),
+      },
+      {
+        name: "Elastic Ring",
+        description:
+          "An elastic ring in an electric locomotive is a pliable ring element placed inside the traction link (between the bogie and the locomotive body) on three-phase locomotives like WAP5, WAP7, and WAG9 to transfer tractive and braking forces while absorbing shocks and allowing controlled movement.",
+        image: elasticring,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Shock and force absorption:</p>
+              <p>
+                Cushions tractive and braking forces transmitted between the
+                bogie and locomotive body.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Flexible force support:</p>
+              <p>
+                Handles lateral, radial, and torsional loads in a compact ring
+                assembly secured by a retaining ring and plate
+              </p>
+            </li>
+          </>
+        ),
+      },
+      {
+        name: "Long life side buffer, locomotives",
+        description:
+          "A long-life locomotive side buffer absorbs shocks and impact forces at the ends of a train to protect the locomotive and passengers.",
+        image: longlifesidebuffer,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Extended service life:</p>
+              <p>
+                Designs like the RDSO long-life spring pad assembly use a
+                Thermoplastic Elastomer (TPE) sandwich stack with metal plates
+                and carry an 8-year guarantee, reducing frequent part
+                replacements.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">High load and energy capacity:</p>
+              <p>
+                Built to withstand up to 1000 kN maximum buff load with a
+                minimum dynamic energy capacity of 30 kJ and over 60% energy
+                absorption.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Better damping and durability:</p>
+              <p>
+                High-damping elastomer construction handles heavy shocks
+                reliably compared to older basic pads or springs.
+              </p>
+            </li>
+          </>
+        ),
+      },
+      {
+        name: "Rubber spring, EMD",
+        description:
+          "Rubber Spring Assembly (Assy) is a heavy-duty, multi-layered component consisting of rubber vulcanized and bonded between metal plates. It is widely used in locomotive bogies (trucks) to handle severe dynamic forces, absorb shocks, and guide wheelsets.",
+        image: rubberspringemd,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Advantage over helical Spring:</p>
+              <p>
+                Progressive (Gets progressively stiffer as load increases,
+                preventing bottoming out and derailment).
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p>
+                Highly effective acoustic insulator; dampens structural noise
+                and hums for a silent ride.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p>
+                Inherent self-damping (hysteresis) properties; dissipates energy
+                without extra components.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p>
+                Handles compressive, lateral, and torsional shear loads all at
+                once.
+              </p>
+            </li>
+          </>
+        ),
+      },
+      {
+        name: "Spring pad, TPU",
+        description:
+          "Spring Pad (Happy Pad) for secondary suspension Liners for locomotive",
+        image: springpadtpu,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application</p>
+              <p>
+                Used above & below the helical coil spring used in locomotives
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Reduced fretting enhancing the life of the coil springs
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">High load bearing capacity</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Excellent wear & tear resistance</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Excellent oil resistance</p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Excellent weather resistance</p>
+            </li>
+          </>
+        ),
+      },
     ],
   },
   {
     id: "metro",
     label: "Metro",
     items: [
-      { name: "Sealing cap", image: sealingcap },
-      { name: "Rubber buffer", image: rubberbuffer },
-      { name: "Rubber snubber", image: rubbersnubber },
+      // { name: "Sealing cap", image: sealingcap },
+      // { name: "Rubber buffer", image: rubberbuffer },
+      // { name: "Rubber snubber", image: rubbersnubber },
+      {
+        name: "Conical Spring",
+        description:
+          "A conical rubber spring is a rubber-and-metal suspension element used mainly in railway coach bogies and axle boxes to support loads, guide wheelsets, and damp vibrations. It gives passengers a smoother, quieter ride while cutting down on routine maintenance",
+        image: "",
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">
+                Low or no lubrication maintenance:
+              </p>
+              <p>
+                Unlike metal coil or leaf springs that need regular greasing or
+                wear parts, conical rubber springs need no lubrication.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Quieter ride:</p>
+              <p>
+                Reduces squeaking and dampens high-frequency vibration and
+                noise.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Progressive stiffness:</p>
+              <p>
+                Its conical rubber-metal design creates softer deflection at
+                first and stiffer support under heavier loads, helping stability
+                and derailment resistance.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Multi-directional control:</p>
+              <p>
+                Handles vertical, lateral, and longitudinal stiffness in a
+                compact shape, sometimes using slots or voids to tune horizontal
+                stiffness.
+              </p>
+            </li>
+          </>
+        ),
+      },
     ],
   },
   {
     id: "track",
     label: "Track",
-    items: [{ name: "Track under-rail pad", image: trackunderrailpad }],
+    items: [
+      {
+        name: "Track under-rail pad",
+        modalHeading: "Thermoplastic polyurethane (TPU) track pads",
+        image: trackunderrailpad,
+        details: (
+          <>
+            <li className="space-y-1">
+              <p className="font-semibold">Primary Application:</p>
+              <p>
+                sit between the steel rail and the sleeper or baseplate to
+                cushion loads, dampen vibration, and protect track components.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">High strength and elasticity:</p>
+              <p>
+                Combines load-bearing strength, high impact resistance, and good
+                elasticity so pads flex under stress and return to shape.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Abrasion and weather resistance:</p>
+              <p>
+                Resists wear, weathering, and chemicals under heavy, continuous
+                rail operation.
+              </p>
+            </li>
+            <li className="space-y-1">
+              <p className="font-semibold">Longer component life:</p>
+              <p>
+                Helps reduce wear on rails, sleepers, and fastenings, extending
+                maintenance intervals
+              </p>
+            </li>
+          </>
+        ),
+      },
+    ],
   },
 ];
 
