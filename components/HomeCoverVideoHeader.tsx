@@ -5,7 +5,7 @@ const HomeCoverVideoHeader = () => {
   return (
     <section
       className="
-        relative flex flex-col w-full mb-20 overflow-hidden bg-black
+        relative flex flex-col w-full lg:mb-20 overflow-hidden bg-black
         min-h-[calc(100svh-var(--header-h,88px))]
         md:min-h-0 md:aspect-video
       "

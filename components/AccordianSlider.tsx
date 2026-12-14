@@ -321,7 +321,7 @@ export default function ExpandingSlider() {
 
   return (
     <div
-      className="@container w-full"
+      className="@container w-full lg:pb-40 lg:pt-20"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
