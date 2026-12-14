@@ -196,7 +196,7 @@ type ProductItem = {
   details?: ReactNode;
 };
 
-type Category = {
+export type Category = {
   id: string;
   label: string;
   items: ProductItem[];

@@ -1,17 +1,12 @@
 "use client";
 
+import { Category } from "@/lib/data";
 import Image, { StaticImageData } from "next/image";
 import { useState } from "react";
 
 type ProductItem = {
   name: string;
   image: StaticImageData;
-};
-
-type Category = {
-  id: string;
-  label: string;
-  items: ProductItem[];
 };
 
 const SolutionsProductCatalog = ({
