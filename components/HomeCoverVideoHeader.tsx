@@ -1,11 +1,18 @@
+"use client";
+
 import BackgroundVideo from "next-video/background-video";
 import homeHeaderVideo from "@/videos/Aryan Exporters Corporate v4.mp4";
 
 const HomeCoverVideoHeader = () => {
+  const scrollToNext = () => {
+    document
+      .getElementById("about-us")
+      ?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
   return (
     <section
       className="
-        relative flex flex-col w-full lg:mb-20 overflow-hidden bg-black
+        relative font-montserrat flex flex-col w-full lg:mb-20 overflow-hidden bg-black
         min-h-[calc(100svh-var(--header-h,88px))]
         md:min-h-0 md:aspect-video
       "
@@ -36,14 +43,21 @@ const HomeCoverVideoHeader = () => {
         </div>
 
         {/* Scroll to Explore Indicator */}
-        <div className="flex-[0.4] flex flex-col items-center justify-center gap-3 pb-8 text-white mt-auto">
+        <button
+          type="button"
+          onClick={scrollToNext}
+          aria-label="Scroll to next section"
+          className="flex-[0.4] flex flex-col items-center justify-center gap-3 pb-8 text-white mt-auto cursor-pointer bg-transparent border-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70 rounded-lg"
+        >
+          {/* <div className="flex-[0.4] flex flex-col items-center justify-center gap-3 pb-8 text-white mt-auto"> */}
           <div className="w-6 h-10 border-2 border-white rounded-full flex justify-center pt-2">
             <div className="w-1 h-2 bg-white rounded-full animate-bounce" />
           </div>
           <span className="text-sm font-medium tracking-wider">
             Scroll to Explore
           </span>
-        </div>
+          {/* </div> */}
+        </button>
       </div>
     </section>
   );

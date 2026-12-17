@@ -19,10 +19,7 @@ const About = () => {
         <GroupofCompanies />
         <AboutCertificatesAwards />
         <AboutCollaborators />
-        <AboutCollaborators
-          sectionHeading="Technology Partners"
-          logoData={partners}
-        />
+        <AboutCollaborators sectionHeading="Partners" logoData={partners} />
         <AboutCollaborators sectionHeading="Customers" logoData={customers} />
       </div>
       <StartConvo />

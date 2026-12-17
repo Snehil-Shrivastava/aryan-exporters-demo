@@ -15,14 +15,14 @@ const AboutStats = [
     number: "10",
     description: "Innovations in Products",
   },
-  {
-    number: "200",
-    description: "Customers Across Globe",
-  },
-  {
-    number: "4",
-    description: "CSR Initiatives",
-  },
+  // {
+  //   number: "200",
+  //   description: "Customers Across Globe",
+  // },
+  // {
+  //   number: "4",
+  //   description: "CSR Initiatives",
+  // },
 ];
 
 const COUNT_DURATION = 1200; // ms — tweak to taste
@@ -80,10 +80,13 @@ const HomeAboutStats = () => {
     return () => cancelAnimationFrame(rafId);
   }, [hasEntered]);
 
+  const lastIndex = AboutStats.length - 1;
+
   return (
     <div
       ref={sectionRef}
-      className="my-25 grid grid-cols-5 max-md:grid-cols-1 md:max-lg:grid-cols-2 max-md:gap-y-4 max-lg:gap-y-10"
+      // className="my-25 grid grid-cols-5 max-md:grid-cols-1 md:max-lg:grid-cols-2 max-md:gap-y-4 max-lg:gap-y-10"
+      className="flex flex-wrap max-md:gap-y-4 max-lg:gap-y-10 justify-between max-xl:mt-4"
     >
       {AboutStats.map((stats, index) => {
         const target = Number(stats.number);
@@ -98,18 +101,22 @@ const HomeAboutStats = () => {
         return (
           <div
             key={index}
-            className={`text-center px-2 ${
-              index != 4 ? "lg:border-r border-neutral-400 max-md:border-b" : ""
+            className={`text-center flex-1 1440p:px-2 ${
+              index != lastIndex
+                ? "lg:max-xl:border-r 1440p:border-r border-neutral-400"
+                : ""
             }`}
+            // className={`text-center flex-1 lg:px-2 lg:border-r border-neutral-400`}
           >
             <h2
-              className="text-brand-red text-4xl xl:max-1440p:text-5xl 1440p:max-2xl:text-6xl 2xl:text-7xl font-bold tabular-nums"
+              className="text-brand-red text-3xl md:max-lg:text-5xl lg:max-xl:text-6xl xl:max-1440p:text-[40px] 1440p:max-2xl:text-5xl 2xl:text-6xl font-bold tabular-nums"
               aria-label={stats.number}
             >
               {display}
               {index != 0 && index != 4 ? "+" : ""}
             </h2>
-            <p className="text-xl xl:max-1440p:text-base lg:max-xl:text-base 1440p:text-2xl py-5 2xl:py-10 flex flex-col leading-6 1440p:max-2xl:leading-8 2xl:leading-12">
+            {/* <p className="text-xl xl:max-1440p:text-base lg:max-xl:text-base 1440p:text-2xl py-5 2xl:py-10 flex flex-col leading-6 1440p:max-2xl:leading-8 2xl:leading-12"> */}
+            <p className="text-[10px] md:max-lg:text-base lg:max-xl:text-xl xl:max-1440p:text-sm 1440p:max-2xl:text-base 2xl:text-xl flex flex-col leading-6 1440p:max-2xl:leading-8 2xl:leading-12 pt-1.5">
               {/* {stats.description.split(" ").map((text, i) => ( */}
               <span>{stats.description}</span>
               {/* ))} */}

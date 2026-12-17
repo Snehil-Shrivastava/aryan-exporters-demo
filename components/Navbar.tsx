@@ -16,6 +16,10 @@ type NavItem = {
 
 const navLinks: NavItem[] = [
   {
+    label: "about",
+    link: "/about",
+  },
+  {
     label: "solutions",
     link: "",
     children: [
@@ -41,12 +45,12 @@ const navLinks: NavItem[] = [
     link: "/capabilities",
   },
   {
-    label: "Success stories",
-    link: "/success-stories",
+    label: "nabl lab testing",
+    link: "/lab-testing",
   },
   {
-    label: "about",
-    link: "/about",
+    label: "Success stories",
+    link: "/success-stories",
   },
   {
     label: "company",
@@ -329,13 +333,13 @@ const Navbar = () => {
         </Link>
 
         {/* desktop links + cta */}
-        <div className="hidden flex-[0.8] items-stretch justify-end gap-10 lg:flex 1440p:flex-[0.7] 1440p:gap-5 2xl:gap-20">
+        <div className="hidden flex-[0.8] items-stretch justify-end gap-10 lg:flex 1440p:flex-[0.7] 1440p:gap-5 2xl:gap-20 pr-5 sm:pr-8 1440p:pr-15">
           <ul className="flex max-w-250 flex-1 items-stretch justify-end gap-10 text-sm font-semibold xl:max-1440p:gap-15 xl:max-1440p:text-xs max-xl:text-[10px] 1440p:justify-around">
             {navLinks.map((nav) => (
               <DesktopNavItem key={nav.label} nav={nav} />
             ))}
           </ul>
-          <Link
+          {/* <Link
             type="button"
             href={`/lab-testing`}
             className="flex items-center gap-5 bg-brand-red px-10 font-bold text-white max-1440p:gap-2.5 max-1440p:px-5 1440p:max-2xl:px-6"
@@ -349,7 +353,7 @@ const Navbar = () => {
               strokeWidth={1.5}
               className="max-lg:w-8 lg:max-xl:w-6 xl:max-1440p:w-8"
             />
-          </Link>
+          </Link> */}
         </div>
 
         {/* hamburger */}
@@ -459,7 +463,7 @@ const Navbar = () => {
           })}
         </ul>
 
-        <div className="p-5 sm:px-8">
+        {/* <div className="p-5 sm:px-8">
           <Link
             type="button"
             href={`/lab-testing`}
@@ -469,7 +473,7 @@ const Navbar = () => {
             <span>NABL Lab Testing</span>
             <ArrowUpRight size={20} strokeWidth={1.5} />
           </Link>
-        </div>
+        </div> */}
       </div>
     </nav>
   );
