@@ -16,7 +16,8 @@
     "next": "16.4.1",
     "next-video": "^2.8.2",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "swiper": "^14.5.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "^4",

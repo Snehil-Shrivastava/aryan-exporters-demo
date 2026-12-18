@@ -118,7 +118,7 @@ const LabTestingTests = () => {
           <div className="mb-12 overflow-x-auto">
             {/* Min width keeps the columns from squashing; removed at 1440p */}
             <div className="min-w-275 1440p:min-w-0">
-              <div className="grid grid-cols-16 bg-brand-red px-6 py-2.5 rounded-lg">
+              <div className="grid grid-cols-16 bg-brand-red px-6 py-2.5 rounded-lg gap-x-6">
                 <div className="uppercase text-white font-semibold tracking-wider col-span-6">
                   <span>property</span>
                 </div>
@@ -135,7 +135,7 @@ const LabTestingTests = () => {
               {labTestingTestsData.map((data, index) => (
                 <div
                   key={index}
-                  className="grid grid-cols-16 px-6 py-4 border-b border-b-neutral-300"
+                  className="grid grid-cols-16 px-6 py-4 border-b border-b-neutral-300  gap-x-6"
                 >
                   <div className="font-bold col-span-6 flex flex-col">
                     <span className="py-2.5">{data.property}</span>

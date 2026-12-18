@@ -3,7 +3,7 @@ import csrHeaderImg from "@/public/images/about-heroImg.png";
 
 const CSRHeader = () => {
   return (
-    <div className="flex gap-15 mb-25 max-md:mb-0 items-stretch max-1440p:pt-1">
+    <div className="flex gap-15 mb-25 max-xl:mb-0 items-stretch max-1440p:pt-1">
       <div className="flex flex-col gap-0 max-lg:gap-0 max-1440p:gap-6 w-full text-white relative px-25 py-15 max-xl:px-10 max-xl:py-10 mb-10 rounded-2xl overflow-hidden">
         <Image
           src={csrHeaderImg}

@@ -2,7 +2,7 @@ const CapabilitiesBanner = () => {
   return (
     <div className="bg-brand-red text-white py-15 max-xl:py-8 mt-25 max-lg:mt-0">
       <div className="max-w-[1920px] mx-auto px-10 grid grid-cols-3 max-md:grid-cols-1 md:max-lg:grid-cols-2 max-lg:gap-y-15 gap-x-15 justify-center">
-        <div className="border-l-4 border-white pl-6 max-w-87.5 max-lg:text-sm">
+        <div className="border-l-4 border-white pl-6 max-w-87.5 max-xl:text-sm">
           <h4 className="font-bold text-xl mb-2 max-lg:text-base">
             ISO 9001:2015
           </h4>
@@ -11,7 +11,7 @@ const CapabilitiesBanner = () => {
             validity to 17 May 2029. The scope reaches well beyond rail.
           </p>
         </div>
-        <div className="border-l-4 border-white pl-6 max-w-87.5 max-lg:text-sm">
+        <div className="border-l-4 border-white pl-6 max-w-87.5 max-xl:text-sm">
           <h4 className="font-bold text-xl mb-2 max-lg:text-base">
             IRIS certification
           </h4>
@@ -20,7 +20,7 @@ const CapabilitiesBanner = () => {
             2028. Business category rolling stock.
           </p>
         </div>
-        <div className="border-l-4 border-white pl-6 max-w-87.5 max-lg:text-sm">
+        <div className="border-l-4 border-white pl-6 max-w-87.5 max-xl:text-sm">
           <h4 className="font-bold text-xl mb-2 max-lg:text-base">
             IRIS certification
           </h4>

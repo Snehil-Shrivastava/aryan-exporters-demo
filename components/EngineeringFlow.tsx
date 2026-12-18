@@ -110,7 +110,7 @@ export default function EngineeringFlow() {
                     : "flex-none bg-white hover:bg-gray-50 border-t border-gray-100"
                 }`}
               >
-                <div className="max-md:p-4 md:max-xl:p-6 xl:max-1440p:px-8 xl:max-1440p:py-4 p-10 flex flex-col h-full">
+                <div className="max-md:p-4 md:max-xl:p-6 xl:max-1440p:px-8 xl:max-1440p:py-4 1440p:max-2xl:py-6 py-8 px-10 flex flex-col h-full">
                   {/* Tab Header */}
                   <div className="flex items-center gap-4">
                     <span
@@ -137,7 +137,7 @@ export default function EngineeringFlow() {
                   <div
                     className={`transition-all duration-700 ease-in-out overflow-hidden flex flex-col flex-1 ${
                       isActive
-                        ? "opacity-100 max-h-125 mt-6"
+                        ? "opacity-100 max-h-125 mt-6 1440p:max-2xl:mt-4"
                         : "opacity-0 max-h-0 mt-0 pointer-events-none"
                     }`}
                   >
