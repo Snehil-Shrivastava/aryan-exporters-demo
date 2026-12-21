@@ -13,13 +13,13 @@ const LabTesting = () => {
     <div className="py-14 max-md:py-8 w-full font-montserrat">
       <div className="px-10 max-lg:px-4 max-w-[1920px] mx-auto w-full md:max-lg:pb-15">
         <LabTestingHeader />
-        <LabTestingCertificate />
+        {/* <LabTestingCertificate /> */}
       </div>
-      <LabTestingAwards />
-      <LabTestingEquipment />
+      {/* <LabTestingAwards /> */}
+      {/* <LabTestingEquipment /> */}
       <LabTestingTests />
-      <LabTestingOwnProducts />
-      <LabTestingBanner />
+      {/* <LabTestingOwnProducts /> */}
+      {/* <LabTestingBanner /> */}
       <LabTestingEnquiry />
       <StartConvo />
     </div>

@@ -242,7 +242,7 @@ const LabTestingEnquiry = () => {
           </form>
 
           {/* Downloads */}
-          <section className="rounded-2xl bg-neutral-100 px-6 py-8 lg:px-10 lg:py-10">
+          {/* <section className="rounded-2xl bg-neutral-100 px-6 py-8 lg:px-10 lg:py-10">
             <h3 className="mb-8 text-lg md:text-xl font-bold uppercase">
               Downloads
             </h3>
@@ -258,7 +258,7 @@ const LabTestingEnquiry = () => {
                 </a>
               ))}
             </div>
-          </section>
+          </section> */}
         </div>
       </div>
     </div>

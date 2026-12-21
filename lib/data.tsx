@@ -184,9 +184,13 @@ import environmentImg from "@/public/images/CSR_environment.png";
 import communityImg from "@/public/images/CSR_community.png";
 import templeImg from "@/public/images/CSR_temple.png";
 
+import stage1Img from "@/public/images/capabilities_stage1.png";
+import stage2Img from "@/public/images/capabilities_stage2.png";
+import stage3Img from "@/public/images/capabilities_stage3.png";
+
 import zedcertificateImg from "@/public/images/zedcertified.png";
 import etindustrychangemakersImg from "@/public/images/et_industry_change_makers.png";
-import { ReactNode } from "react";
+import { JSX, ReactNode } from "react";
 
 type ProductItem = {
   name: string;
@@ -1690,6 +1694,130 @@ export const Stage3Listitems = [
   "Endurance and field trial results before release",
   "Material analysis on incoming stock and finished product alike",
 ];
+
+export type StageDataType = {
+  id: string;
+  image: StaticImageData;
+  stageTxt: string;
+  stageHeading: string;
+  stageSubTxt: string;
+  stageContent: JSX.Element;
+  stageTags: string[];
+};
+
+export const CapabilitiesStages: {
+  stage1: StageDataType[];
+  stage2: StageDataType[];
+  stage3: StageDataType[];
+} = {
+  stage1: [
+    {
+      id: "designR&D",
+      image: stage1Img,
+      stageTxt: "stage 01 - design and r&d",
+      stageHeading: "Nothing is cut until we know what it will do",
+      stageSubTxt:
+        "Rubber does not behave like steel, it will not forgive being designd as though it does.",
+      stageContent: (
+        <>
+          <p>
+            It is non-linear, it changes with temperature, it takes a set, and
+            the way it is bonded matters as much as its shape. So the analysis
+            comes first, every time. We read the requirement, select the
+            material, model the geometry and run it against your load case
+            before anything is committed to tooling.
+          </p>
+          <p>
+            If we think the requirement itself is wrong, you hear it at this
+            stage, not after the tooling is cut.
+          </p>
+          <p>
+            Development work runs on the same basis. The air spring programme
+            took close to eight years, the traction motor bellow two, and both
+            started from a requirement for which no proven design existed in
+            India.
+          </p>
+        </>
+      ),
+      stageTags: [
+        "AutoCAD",
+        "SolidWorks",
+        "ANSYS",
+        "Two decades in railway component development",
+      ],
+    },
+  ],
+  stage2: [
+    {
+      id: "manufacture",
+      image: stage2Img,
+      stageTxt: "stage 02 — manufacture",
+      stageHeading: "Produced where it was designed, under one quality system",
+      stageSubTxt:
+        "The point of making it here is repeatability: the component you qualify is the component you receive for the next ten years.",
+      stageContent: (
+        <>
+          <p>
+            Rubber, engineering plastic and polyurethane components are produced
+            on the same site on which they were designed and tested, under ISO
+            9001 and, for rolling stock, IRIS. Moulding is PLC-controlled,
+            batching is automatic, and adhesive application for rubber-to-metal
+            bonded parts is automated rather than done by hand, because that is
+            the step that decides whether the bond holds.
+          </p>
+          <p>
+            Every batch carries records traceable back to the compound it was
+            mixed from.
+          </p>
+        </>
+      ),
+      stageTags: [
+        "Desma rubber injection",
+        "Ferromatik Milacron plastic injection",
+        "Baulé polyurethane injection",
+        "Transfer and compression moulding",
+      ],
+    },
+  ],
+  stage3: [
+    {
+      id: "testing",
+      image: stage3Img,
+      stageTxt: "stage 03 — testing",
+      stageHeading: "The laboratory holds its own accreditation",
+      stageSubTxt:
+        "An independent judgement on how we test, not a statement about how we manufacture.",
+      stageContent: (
+        <>
+          <p>
+            The laboratory at the works is accredited to ISO/IEC 17025:2017 in
+            its own right. That is why a test report issued here means something
+            to somebody who has never visited it, and why the report can be
+            written against your specification rather than ours.
+          </p>
+          <p>
+            Quality is controlled at three points: incoming material, in
+            process, and finished product. New products go through accelerated
+            endurance testing, then trials in service, before they are released.
+          </p>
+          <p>
+            A component that fails on the rig goes back to design, not forward
+            to production. That loop is why development here takes longer at the
+            start than buying a part off a shelf, and why it costs less by the
+            third year.
+          </p>
+        </>
+      ),
+      stageTags: [
+        "Rheometer, on every batch",
+        "Tensile testing machine",
+        "Digital universal testing machine",
+        "Fatigue and torque rig",
+        "Analytical bench",
+      ],
+    },
+  ],
+};
 
 export const SupportingCapabilities = [
   {

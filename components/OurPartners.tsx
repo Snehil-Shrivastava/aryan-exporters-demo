@@ -8,7 +8,7 @@ import { OurPartnersLogos } from "@/lib/data";
 // Define the tabs
 const TABS = [
   { id: "customers", label: "Customers" },
-  { id: "technology", label: "Technology Partners" },
+  { id: "technology", label: "Partners" },
   { id: "collaborators", label: "Collaborators" },
 ];
 

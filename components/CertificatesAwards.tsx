@@ -312,7 +312,6 @@ const CertificatesAwards = () => {
             Proving our capabilities and being recognized for it at multiple
             steps.&nbsp;
           </span>
-          <span>Click any to know more.</span>
         </p>
       </div>
 
