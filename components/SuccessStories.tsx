@@ -48,7 +48,9 @@ const SuccessStoriesSection = ({
           {storyTitle}
         </h2>
         <div className="flex flex-col gap-10 max-lg:gap-6 mt-10 max-lg:mt-4 lg:max-1440p:mt-6">
-          <h3 className="font-semibold text-xl max-lg:text-base">{text1}</h3>
+          <h3 className="font-medium text-xl max-lg:text-base opacity-80 italic">
+            {text1}
+          </h3>
           <div className="flex justify-between gap-15 max-md:flex-col max-md:gap-8">
             {image.map((image, i) => (
               <div key={i} className="relative overflow-hidden rounded-xl">

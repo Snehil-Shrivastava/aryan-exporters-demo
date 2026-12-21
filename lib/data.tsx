@@ -741,21 +741,21 @@ export const BogieCategory: Category[] = [
         details: (
           <>
             <li className="space-y-1">
-              <p className="font-semibold">Varient 'A':</p>
+              <p className="font-semibold">Varient &apos;A&apos;:</p>
               <p>
                 Pre load (Kg) - 1750± 0200 (Generally applicable for wagons
                 having empty body weight up to 9.4t)
               </p>
             </li>
             <li className="space-y-1">
-              <p className="font-semibold">Varient 'B'</p>
+              <p className="font-semibold">Varient &apos;B&apos;</p>
               <p>
                 Pre load (Kg) - 2000± 0250 (Generally applicable for wagons
                 having empty body weight between 9.4t to 12.7t)
               </p>
             </li>
             <li className="space-y-1">
-              <p className="font-semibold">Varient 'C'</p>
+              <p className="font-semibold">Varient &apos;C&apos;</p>
               <p>Pre load (Kg) - 2700± 0300</p>
             </li>
           </>
@@ -1721,65 +1721,60 @@ export const Story1Arr = {
   story: "01 - air spring",
   storyTitle: "A fully indigenised air spring for Indian Railways",
   text1:
-    "Eight years of development, an assembly built in house down to the bellow, and certification by RDSO after a year in service.",
+    "Eight years of development, built in house down to the bellow, certified by RDSO after a year in service.",
   image: [story1img],
   tags: [
     "Eight-year programme",
-    "180 kN ",
-    "RDSO certified ",
+    "180 kN",
+    "RDSO certified",
     "Bellow manufactured in house",
   ],
   oppportunityTxt: (
     <>
       <p>
-        Indian Railways had moved from metal springs to air springs in secondary
-        suspension in order to improve ride quality as the network moved towards
-        higher speeds. The technology was new, and Railways required its vendors
-        to bring it into the country to meet demand. Industry responded through
-        technology agreements with established air spring manufacturers
-        overseas. That response met the immediate requirement, but it left a
-        gap: there was still no fully indigenised source for the product. The
-        air bellow, the most critical assembly within the air spring, demanded a
-        scale of analysis and research to produce in India that would withstand
-        the performance requirements of Indian Railways in full.
+        As the network moved towards higher speeds, Indian Railways replaced
+        metal springs with air springs in secondary suspension to improve ride
+        quality. The technology was new to India, and Railways asked its vendors
+        to bring it into the country.
       </p>
       <p>
-        Aryan accepted that challenge and undertook to manufacture the complete
-        air spring assembly, bellow included, in house.
+        Industry answered with technology agreements with manufacturers
+        overseas. That met the immediate demand, but it left the country without
+        a fully indigenised source. The air bellow, the most critical part of
+        the assembly and the hardest to make, was the reason why.
       </p>
+      <p>Aryan took on the whole assembly, bellow included.</p>
     </>
   ),
   challengeTxt: (
     <>
       <p>
-        India had a number of rubber tyre manufacturers, but none with the
-        technology to produce the flexible air bellow that an air spring
-        assembly requires. Road wheels are made of solid rubber and are designed
-        to generate friction; that technology does not transfer to a flexible
-        rubber bellow which must withstand the stresses experienced in rolling
-        stock operation.
+        India had rubber tyre manufacturers, but none who could make a flexible
+        air bellow. A road tyre is solid rubber built to generate friction. None
+        of that transfers to a bellow that has to flex under the loads of
+        rolling stock.
       </p>
       <p>
-        Building an air suspension meant building a product that would meet the
-        load, fatigue and envelope requirements of Indian Railways. That
-        involved not only designing the system, but developing the chemical
-        composition of the material used for the air bellow.
+        Meeting Railways&apos; load, fatigue and envelope requirements meant
+        designing the system and developing the rubber compound for the bellow
+        from scratch.
       </p>
       <p>
-        Alongside the system design, and working closely with our suppliers, we
-        developed the plant and machinery required to manufacture the air bellow
-        in house.
+        It also meant building the plant to make it. We developed that machinery
+        with our suppliers, alongside the design itself.
       </p>
     </>
   ),
   achievementTxt: (
     <>
       <p>
-        The programme ran for close to eight years and was full of new problems,
-        each of which called for strict design discipline and a willingness to
-        experiment. The approval of our 180 kN air spring for field trial, and
-        its certification by RDSO after more than a year in service, was a
-        considerable moment for the company.
+        The programme ran for close to eight years. Every stage brought a
+        problem nobody had solved here before, and each one took design
+        discipline and a willingness to experiment.
+      </p>
+      <p>
+        Our 180 kN air spring went to field trial and was certified by RDSO
+        after more than a year in service.
       </p>
       <p>
         Aryan is today the only supplier of a fully indigenised air spring to
@@ -1799,64 +1794,61 @@ export const Story2Arr = {
     "In service since 2005",
     "22 t and 25 t",
     "Modular, field-replaceable",
-    "Developed with Lanxess",
+    "Developed with LANXESS",
   ],
   oppportunityTxt: (
     <>
       <p>
-        The side bearer assembly used on Indian Railways wagons had already been
-        through several changes and was still subject to failures reported from
-        the field. Whether the failure was of the metal spring within the side
-        bearer or the wearing of the assembly components, each one carried a
-        maintenance burden and a cost to Railways.
+        The side bearer on Indian Railways wagons had already been redesigned
+        several times and was still failing in the field. Sometimes the metal
+        spring inside gave way, sometimes the assembly simply wore out. Either
+        way it meant maintenance and cost.
       </p>
+      <p>Railways wanted the failures to stop for good.</p>
       <p>
-        Indian Railways was looking for a solution that would end the recurring
-        failures and improve the service life of the component. It was clear to
-        us that this needed more than a change of design. The application and
-        the assembly had to be reconsidered as a whole, and a permanent solution
-        provided.
+        To us it was clear that another change of design would not do it. The
+        application and the assembly had to be rethought together.
       </p>
     </>
   ),
   challengeTxt: (
     <>
       <p>
-        India’s freight wagons are the lifeline of the country for the movement
-        of critical goods. They operate in conditions that vary to extremes, and
-        loading and unloading introduce further demands.
+        India&apos;s freight wagons carry the goods the country runs on. They
+        work in conditions that swing to extremes, and loading and unloading add
+        demands of their own.
       </p>
       <p>
-        The solution had to extend the life of the product, withstand that
-        working environment, and reduce wear on the wagon itself.
+        So the answer had to last longer, survive that environment, and take
+        wear off the wagon as well.
       </p>
       <p>
-        Aryan developed a spring function in polyurethane capable of sustaining
-        the load while offering a modular design that improves both service life
-        and reusability. In partnership with Lanxess and other industry
-        partners, and after extensive simulation and physical testing at our own
-        premises, a new product design was released. It offers the following
-        advantages over the conventional product:
+        We built the spring function in polyurethane: strong enough to carry the
+        load, and modular, so the assembly could be serviced rather than
+        scrapped. The design was developed with Lanxess and other industry
+        partners, and proved through simulation and physical testing at our own
+        premises.
       </p>
+      <p>What it does better than the conventional product:</p>
       <ul
         style={{ listStyleType: "disc" }}
         className="marker:text-neutral-600 flex flex-col gap-6 ml-8 mt-8"
       >
         <li>
-          A modular polyurethane and metal spring design, meeting the load,
-          deflection and fatigue requirements of Indian Railways.
+          A modular polyurethane and metal spring, meeting Railways&apos; load,
+          deflection and fatigue requirements.
         </li>
         <li>
-          No single point of failure: the modular approach allows a failed
-          component to be replaced in place of the complete assembly.
+          No single point of failure. A worn part is replaced on its own, not
+          with the whole assembly.
         </li>
         <li>
-          Extended service life, through a TPU sleeve that restores the service
-          height where it has worn in operation.
+          A TPU sleeve that restores service height as it wears, extending the
+          life of the unit.
         </li>
         <li>
-          A change of material in the top housing, so that the housing takes the
-          wear where it meets the wagon bed, improving the life of the wagon.
+          A change of material in the top housing, so the housing takes the wear
+          where it meets the wagon bed, and the wagon lasts longer for it.
         </li>
       </ul>
     </>
@@ -1864,10 +1856,9 @@ export const Story2Arr = {
   achievementTxt: (
     <>
       <p>
-        The constant contact side bearer is a design that removed component
-        failures from the application for Indian Railways. With more than twenty
-        years in operation, the system has almost no failures reported across
-        the three companies that collaborated on its development.
+        The constant contact side bearer took component failure out of the
+        application. More than twenty years on, the three companies that
+        developed it together have almost no failures reported between them.
       </p>
     </>
   ),
@@ -1877,7 +1868,7 @@ export const Story3Arr = {
   story: "03 - rubber bellow",
   storyTitle: "A single-piece moulded bellow for traction motor cooling",
   text1:
-    "Two years of development, first to the Indian market, and the design was shared with Railways so that a specification could be written for the industry.",
+    "Two years of development, first to the Indian market, and the design was handed to Railways so a specification could be written for the industry.",
   image: [story3img],
   tags: [
     "Single-piece seamless moulding",
@@ -1888,36 +1879,32 @@ export const Story3Arr = {
   oppportunityTxt: (
     <>
       <p>
-        The traction motors of Indian locomotives require a constant supply of
-        air from the loco body in order to keep the system cool in operation. It
-        is a simple requirement, and a demanding one. The channel carrying that
-        air must be flexible enough to absorb the movement between bogie and
-        cabin, and must remain intact so that the supply continues without loss.
+        A locomotive&apos;s traction motors need a constant feed of air from the
+        loco body to stay cool. Simple enough to state, and hard to build. The
+        duct carrying that air has to flex with every movement between bogie and
+        cabin, and it cannot leak.
       </p>
     </>
   ),
   challengeTxt: (
     <>
       <p>
-        A bellow has to move, bend and stretch, day after day, without cracking
-        or breaking. Producing one to that standard in a single piece is not
-        straightforward.
+        A bellow bends, stretches and recovers, day after day, and must not
+        crack. Making one in a single piece, with no seam to fail, is the
+        difficult part.
       </p>
       <p>
-        Through careful design, Aryan arrived at a single, seamlessly moulded
-        rubber bellow that meets the requirement. Better materials, a more
-        considered design and controlled manufacture produced a bellow that is
-        compliant where it has to bend, strong where it has to hold, and durable
-        in long service.
+        Two years of work got us there: better materials, a more careful design,
+        and tight control in manufacture. The result gives where it has to bend
+        and holds where it has to seal, and it keeps doing both in long service.
       </p>
-      <p>The development took two years.</p>
     </>
   ),
   achievementTxt: (
     <p>
-      Aryan was the first to introduce the product to Indian Railways, and
-      shared its design with Railways so that a specification could be drawn up
-      for other suppliers to work to.
+      Aryan was the first to bring the product to Indian Railways. We then gave
+      Railways the design, so a specification could be written for the rest of
+      the industry to work to.
     </p>
   ),
 };
@@ -1926,7 +1913,7 @@ export const Story4Arr = {
   story: "04 - spring pad",
   storyTitle: "The Happy Pad: protecting primary suspension springs",
   text1:
-    "Some products are manufactured; others are invented. The Happy Pad belongs to the second category — and it is now fitted to the primary suspension of locomotives and passenger coaches alike.",
+    "Some products are manufactured. Others are invented. The Happy Pad is the second kind, and it is now fitted to the primary suspension of locomotives and passenger coaches alike.",
   image: [story4img],
   tags: [
     "Invented at Aryan",
@@ -1936,31 +1923,31 @@ export const Story4Arr = {
   oppportunityTxt: (
     <>
       <p>
-        Indian Railways was experiencing frequent breakage and damage to the
-        primary suspension springs on its locomotives in service. A single
-        instance of spring damage meant a long overhaul, and operation at
-        reduced speed until the rolling stock could reach its next service
-        point, both of which added to the cost of running the vehicle.
+        Primary suspension springs on Indian Railways locomotives were breaking
+        in service, and often. One damaged spring meant a long overhaul, and
+        running at reduced speed until the locomotive reached its next service
+        point. Both added to the cost of the vehicle.
       </p>
       <p>
-        Aryan invented a spring pad to be fitted below and above the helical
-        spring, acting as a shock absorber and taking the impact out of the
-        primary suspension. Material selection and thickness were the decisive
-        factors, and both were determined from stress and compression analysis
-        of the helical springs.
+        Aryan invented a pad to sit above and below the helical spring,
+        absorbing the shock before it reaches the spring. Material and thickness
+        decided whether it worked, and both came out of stress and compression
+        analysis of the springs themselves.
       </p>
       <p>
-        A simple design, arrived at through precise research, gave a product
-        that removed the problem Indian Railways had been facing.
+        A simple part, arrived at through precise research, and the problem went
+        away.
       </p>
     </>
   ),
   achievementTxt: (
     <>
       <p>
-        In 2010 Aryan was honoured with the President’s Award for this
-        innovation. Following its results on locomotives, the pad has since been
-        rolled out to the primary suspension of passenger coaches as well.
+        In 2010 the innovation was recognised with the President&apos;s Award.
+      </p>
+      <p>
+        On the strength of its results on locomotives, the pad has since been
+        fitted to the primary suspension of passenger coaches as well.
       </p>
     </>
   ),
