@@ -257,13 +257,15 @@ const MILESTONES: Milestone[] = [
   },
 ];
 
-// After the last milestone comes a gap with no dots (null), drawn as a dashed
-// line, then the timeline wraps back round to the first milestone.
-const GAP_SLIDES = 3;
-const SLIDES: (Milestone | null)[] = [
-  ...MILESTONES,
-  ...Array.from({ length: GAP_SLIDES }, () => null),
-];
+// After the last milestone comes a gap (null), then the timeline wraps back
+// round to the first milestone.
+const SLIDES: (Milestone | null)[] = [...MILESTONES, null];
+// Width of that gap, compared with one milestone.
+const GAP_WIDTH = 1.5;
+// Three copies in a row. The view stays around the middle one, and jumping by
+// exactly one copy is invisible, which makes the loop endless. (Swiper's own
+// loop option jumps visibly when slides have different widths.)
+const TRACK = [...SLIDES, ...SLIDES, ...SLIDES];
 
 // Auto-scroll speed in pixels per second.
 const SCROLL_SPEED = 100;
@@ -275,6 +277,18 @@ const RESUME_DELAY_MS = 1200;
 // into each slide, so they stay even where one slide meets the next.
 const DASHED_LINE =
   "[mask-image:linear-gradient(to_right,transparent_20%,black_20%,black_80%,transparent_80%)] [mask-size:24px_100%] [mask-repeat:round]";
+
+// Moves the view back into the middle copy once it has left it.
+const keepInMiddle = (swiper: SwiperInstance) => {
+  const copyWidth = swiper.slidesGrid[SLIDES.length];
+  const position = -swiper.translate;
+  let shift = 0;
+  if (position < copyWidth) shift = copyWidth;
+  else if (position >= 2 * copyWidth) shift = -copyWidth;
+  if (!shift) return;
+  swiper.setTransition(0);
+  swiper.setTranslate(swiper.translate - shift);
+};
 
 const HistoryTimelineSwiper = () => {
   const swiperRef = useRef<SwiperInstance | null>(null);
@@ -315,18 +329,9 @@ const HistoryTimelineSwiper = () => {
       // A click during a glide can leave this flag stuck on.
       swiper.animating = false;
 
-      const previousIndex = swiper.activeIndex;
+      keepInMiddle(swiper);
       swiper.setTransition(0);
       swiper.setTranslate(swiper.translate - (SCROLL_SPEED * elapsed) / 1000);
-      swiper.updateProgress();
-      swiper.updateActiveIndex();
-      swiper.updateSlidesClasses();
-
-      // Each time a new slide reaches the left edge, move slides that have
-      // gone past round to the end, keeping the current position.
-      if (swiper.activeIndex !== previousIndex) {
-        swiper.loopFix({ direction: "next", byMousewheel: true });
-      }
     };
     frame = requestAnimationFrame(tick);
 
@@ -354,28 +359,40 @@ const HistoryTimelineSwiper = () => {
         // Drag with the mouse or swipe with a finger, and let it glide.
         freeMode
         grabCursor
-        // Endless loop: after the dashed gap, it wraps back to the first milestone.
-        loop
+        // Begin at 1983 in the middle copy.
+        initialSlide={SLIDES.length}
+        // Before a drag or after a wheel scroll, make sure there's room both ways.
+        onTouchStart={keepInMiddle}
+        onScroll={keepInMiddle}
         // The regular mouse wheel scrolls the timeline sideways.
         mousewheel={{ sensitivity: 1 }}
-        // Number of milestones visible at once. The decimals on small
-        // screens show a peek of the next one so it's obvious you can scroll.
-        slidesPerView={1.4}
-        breakpoints={{
-          640: { slidesPerView: 2.4 },
-          1024: { slidesPerView: 4 },
-        }}
-        className="select-none"
+        // Each slide sets its own width, because the gap is wider than the rest.
+        slidesPerView="auto"
+        // Milestones visible at once. The decimals on small screens show a peek
+        // of the next one so it's obvious you can scroll.
+        className="select-none [--per-view:1.4] sm:[--per-view:2.4] lg:[--per-view:4]"
       >
-        {SLIDES.map((m, i) => (
+        {TRACK.map((m, i) => (
           <SwiperSlide
-            key={m ? `${m.year}-${i}` : `blank-${i}`}
-            // Swiper forces slides to 100% height; we want natural height.
-            style={{ height: "auto" }}
-            aria-hidden={m ? undefined : true}
+            key={i}
+            style={{
+              // Swiper forces slides to 100% height; we want natural height.
+              height: "auto",
+              width: `calc(100% / var(--per-view) * ${m ? 1 : GAP_WIDTH})`,
+            }}
+            // Screen readers only get the middle copy.
+            aria-hidden={
+              !m || i < SLIDES.length || i >= 2 * SLIDES.length
+                ? true
+                : undefined
+            }
           >
-            {/* Image (placeholder for now). Gap slides keep the same height, unseen. */}
-            <div className="px-3 lg:px-4">
+            {/* Image (placeholder for now). The gap has an unseen one, sized as
+                for a single milestone so that its line sits at the same height. */}
+            <div
+              className="px-3 lg:px-4"
+              style={m ? undefined : { width: `${100 / GAP_WIDTH}%` }}
+            >
               <div
                 className={`aspect-4/3 w-full rounded-lg bg-[#9b2527] ${
                   m ? "" : "invisible"
@@ -383,19 +400,25 @@ const HistoryTimelineSwiper = () => {
               />
             </div>
 
-            {/* Dot, with the line running through it. The line stays solid for
-                half a slide past 2026 and before 1983, and is dashed between. */}
+            {/* Dot, with the line running through it. The line starts at the 1983
+                dot, and after 2026 turns dashed and then stops, leaving blank. */}
             <div
               aria-hidden="true"
               className="relative my-6 flex h-3 justify-center"
             >
-              <span
-                className={`absolute left-0 top-[5.5px] h-px w-full bg-brand-red/60 ${
-                  m ? "" : DASHED_LINE
-                }`}
-              />
-              {m && (
-                <span className="relative z-10 h-3 w-3 shrink-0 rounded-full bg-brand-blue" />
+              {m ? (
+                <>
+                  <span
+                    className={`absolute right-0 top-[5.5px] h-px bg-brand-red/60 ${
+                      i % SLIDES.length === 0 ? "w-1/2" : "w-full"
+                    }`}
+                  />
+                  <span className="relative z-10 h-3 w-3 shrink-0 rounded-full bg-brand-blue" />
+                </>
+              ) : (
+                <span
+                  className={`absolute left-0 top-[5.5px] h-px w-2/3 bg-brand-red/60 ${DASHED_LINE}`}
+                />
               )}
             </div>
 
