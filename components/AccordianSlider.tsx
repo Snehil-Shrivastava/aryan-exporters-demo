@@ -97,6 +97,9 @@ export default function ExpandingSlider() {
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
+      <h2 className="text-2xl md:text-3xl 2xl:text-4xl font-semibold xl:col-start-1 xl:row-start-1 mt-30 mb-10">
+        Our Portfolio
+      </h2>
       <div className="flex flex-col w-full gap-2 lg:h-[clamp(28rem,43cqw,45rem)] lg:flex-row lg:gap-2 @4xl:gap-4">
         {slides.map((slide, i) => {
           const isActive = i === active;
@@ -156,9 +159,9 @@ export default function ExpandingSlider() {
                     : "max-lg:hidden lg:opacity-0"
                 }`}
               >
-                <span className="text-xs md:text-sm font-bold opacity-40 @6xl:text-base">
-                  {slide.subheading}
-                </span>
+                {/* <span className="text-xs md:text-sm font-bold opacity-40 @6xl:text-base"> */}
+                {/* {slide.subheading} */}
+                {/* </span> */}
                 <h2 className="mb-3 mt-2 text-xl font-bold leading-tight text-brand-red @4xl:mb-4 @4xl:mt-3 @4xl:text-2xl @6xl:mb-6 @6xl:mt-4 @6xl:text-4xl">
                   {num} {slide.title}
                 </h2>

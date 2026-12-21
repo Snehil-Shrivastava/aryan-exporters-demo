@@ -86,7 +86,7 @@ const HomeAboutStats = () => {
     <div
       ref={sectionRef}
       // className="my-25 grid grid-cols-5 max-md:grid-cols-1 md:max-lg:grid-cols-2 max-md:gap-y-4 max-lg:gap-y-10"
-      className="flex flex-wrap max-md:gap-y-4 max-lg:gap-y-10 justify-between max-xl:mt-4"
+      className="flex flex-wrap max-md:gap-y-4 max-lg:gap-y-10 justify-between max-xl:mt-4 mt-6"
     >
       {AboutStats.map((stats, index) => {
         const target = Number(stats.number);

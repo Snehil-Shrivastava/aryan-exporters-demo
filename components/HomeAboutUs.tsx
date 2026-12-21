@@ -66,7 +66,7 @@ const HomeAboutUs = () => {
 
     //   <HomeAboutStats />
     // </section>
-    <section className="my-16 sm:my-20 xl:my-30">
+    <section className="my-0 sm:my-0 xl:my-0">
       <div className="grid grid-cols-1 xl:grid-cols-2 gap-x-15 gap-y-5 2xl:gap-y-8">
         <div className="flex flex-col gap-5 2xl:gap-8">
           <h2 className="text-2xl md:text-3xl 2xl:text-4xl font-semibold xl:col-start-1 xl:row-start-1">
@@ -96,16 +96,22 @@ const HomeAboutUs = () => {
             <p>
               Aryan Exporters started in Lucknow in 1983 with one rubber product
               and one customer. The works now covers more than 6,000 square
-              metres, with its own mixing, moulding, tool room, polyurethane
-              plant and laboratory, and the catalogue runs past a hundred parts
-              for railways, defence, industry and road.
+              metres, with its own rubber, cut our own tooling, mould and cast
+              in house, and test what comes out in our own laboratory. The whole
+              chain is on the premises.
             </p>
             <p>
-              What changed along the way is what we get asked for. It used to be
-              a part made to a drawing. More often now it is a problem:
-              something failing in service, something that has to be made in
-              India, something nobody here has built before. We kept the
-              factory, and built the engineering around it.
+              That is what lets us take a problem instead of a drawing.
+              Something failing in service, something that has to be made here
+              for the first time, something nobody has built before. We design
+              it, make it, test it, and change the design when the test tells us
+              to.
+            </p>
+            <p>
+              The parts run under railway, defence and industrial equipment. We
+              work to IRIS and ISO 9001, and our laboratory is accredited to
+              ISO/IEC 17025. Those are the standards the rest of the world buys
+              to, and that is where we are pointed next.
             </p>
           </div>
           <HomeAboutStats />
