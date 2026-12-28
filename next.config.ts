@@ -14,6 +14,10 @@ const nextConfig: NextConfig = {
         loaders: ["@tailwindcss/turbopack"],
         as: "*.css",
       },
+      "*.webm": {
+        loaders: ["next-video/webpack/video-raw-loader.js"],
+        as: "*.json",
+      },
     },
   },
 };

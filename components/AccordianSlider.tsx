@@ -8,7 +8,7 @@ import Image from "next/image";
 const slides = [
   {
     title: "Railway Bogie",
-    image: "/images/Bogie.webp",
+    image: "/images/Railway Bogie_Landing.webp",
     href: "/solutions/bogie",
     tags: [
       { label: "Air springs", image: "/images/brake_systems.webp" },
@@ -45,7 +45,7 @@ const slides = [
   },
   {
     title: "Power Electronics",
-    image: "/images/Power Electronics.webp",
+    image: "/images/Power Electronics_landing.webp",
     href: "/solutions/power-electronics",
     tags: [
       { label: "OHE", image: "/images/converters.jpg" },
