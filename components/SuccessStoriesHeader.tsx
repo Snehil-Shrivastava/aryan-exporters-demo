@@ -1,5 +1,5 @@
 import Image from "next/image";
-import successHeroImg from "@/public/images/success-stories-heroImg.png";
+import successHeroImg from "@/public/images/Success Stories Header.webp";
 
 const SuccessStoriesHeader = () => {
   return (

@@ -163,9 +163,9 @@ import longlifericerollers from "@/public/images/Products for Website/Engineerin
 import polyurethaneprintingrollers from "@/public/images/Products for Website/Engineering products/Conveyor and process/Polyurethane printing rollers.png";
 import polyurethanerods from "@/public/images/Products for Website/Engineering products/Conveyor and process/Polyurethane rods.png";
 
-import story1img from "@/public/images/success_story_air_spring.png";
-import story2img1 from "@/public/images/story2img1.png";
-import story2img2 from "@/public/images/story2img2.png";
+import story1img from "@/public/images/Air Spring - Success Stories.webp";
+import story2img1 from "@/public/images/CONSTANT CONTACT SIDE BEARER - Success Stories.webp";
+import story2img2 from "@/public/images/CONSTANT CONTACT SIDE BEARER 2 - Success Stories.webp";
 import story3img from "@/public/images/story3img.png";
 import story4img from "@/public/images/story4img.png";
 

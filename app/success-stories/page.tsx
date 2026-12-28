@@ -34,6 +34,7 @@ const SuccessStories = () => {
           opportunityColSpan="xl:col-span-2"
           challengeColSpan="xl:col-span-2"
           bgColor="bg-[#F5F5F5]"
+          opportunityBesideImage
         />
         <SuccessStoriesSection
           story={stories3.story}
