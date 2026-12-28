@@ -1,6 +1,6 @@
 import Image from "next/image";
 import labTestingHeader from "@/public/images/lab-testing-header.png";
-import aboutHeroImg from "@/public/images/about-heroImg.png";
+import aboutHeroImg from "@/public/images/NABL Lab Testing Header Image.webp";
 
 const LabTestingHeader = () => {
   return (
@@ -10,7 +10,7 @@ const LabTestingHeader = () => {
           src={aboutHeroImg}
           alt=""
           fill
-          className="object-cover object-[center_60%]"
+          className="object-cover object-center"
         />
         <div className="absolute inset-0 bg-linear-to-r from-brand-red from-10% via-brand-red/70 to-transparent" />
         <div className="relative z-10">

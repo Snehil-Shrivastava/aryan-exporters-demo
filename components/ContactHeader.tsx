@@ -60,7 +60,7 @@ const ContactHeader = () => {
               <h4 className="font-bold text-lg mb-1">Mail</h4>
               <p className="opacity-80 text-sm">mail@aryanexp.com</p>
             </div>
-            <div className="bg-[#f5f5f5] rounded-lg px-6 py-3 border border-neutral-300">
+            {/* <div className="bg-[#f5f5f5] rounded-lg px-6 py-3 border border-neutral-300">
               <h4 className="font-bold text-lg mb-1">Hours</h4>
               <p className="opacity-80 text-sm">
                 Monday to Saturday, 9:00 to 19:00 IST
@@ -69,7 +69,7 @@ const ContactHeader = () => {
             <div className="bg-[#f5f5f5] rounded-lg px-6 py-3 border border-neutral-300 flex items-center gap-6">
               <h4 className="font-bold text-lg mb-1">Connect</h4>
               <Image src={linkedInSVG} alt="linkedIn" />
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

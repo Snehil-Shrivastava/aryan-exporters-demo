@@ -1,4 +1,4 @@
-import homeAboutImg from "@/public/images/Landing-page-about.JPG.webp";
+import homeAboutImg from "@/public/images/About Us - Home-optimized.webp";
 import logo from "@/public/aryan_exporters_logo.svg";
 import Image from "next/image";
 import HomeAboutStats from "./HomeAboutStats";
@@ -87,9 +87,10 @@ const HomeAboutUs = () => {
             <Image
               src={homeAboutImg}
               alt=""
-              fill
-              sizes="(min-width: 1280px) 50vw, 100vw"
-              className="object-cover object-[center_60%]"
+              // fill
+              // sizes="(min-width: 1280px) 50vw, 100vw"
+              // className="object-cover object-[center_60%]"
+              className="object-contain object-center rounded-lg"
             />
           </div>
           <div className="flex flex-col gap-5 2xl:gap-8 text-xs md:text-sm lg:text-base 2xl:text-lg leading-relaxed">
@@ -129,9 +130,10 @@ const HomeAboutUs = () => {
           <Image
             src={homeAboutImg}
             alt=""
-            fill
-            sizes="(min-width: 1280px) 50vw, 100vw"
-            className="object-cover object-[center_60%]"
+            // fill
+            // sizes="(min-width: 1280px) 50vw, 100vw"
+            // className="object-cover object-[center_60%]"
+            className="object-contain object-center rounded-lg"
           />
         </div>
       </div>

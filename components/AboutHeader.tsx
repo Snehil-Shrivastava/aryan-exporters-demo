@@ -1,4 +1,4 @@
-import headerImg from "@/public/images/About Us - Home-optimized.webp";
+import headerImg from "@/public/images/About-Page-hero-1-compressed.webp";
 import Image from "next/image";
 import aboutHeroImg from "@/public/images/about-heroImg.png";
 
