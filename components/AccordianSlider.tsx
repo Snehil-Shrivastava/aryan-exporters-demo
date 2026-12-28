@@ -55,7 +55,7 @@ const slides = [
   },
   {
     title: "Smart Embedded Systems",
-    image: "/images/Smart Embedded System.webp",
+    image: "/images/Smart embedded system landing.webp",
     href: "/solutions/smart-embedded-systems",
     tags: [
       { label: "Rolling Stocks", image: "/images/controllers.jpg" },

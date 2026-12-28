@@ -2,7 +2,7 @@ import SolutionsBanner from "@/components/SolutionsBanner";
 import SolutionsHeader from "@/components/SolutionsHeader";
 import StartConvo from "@/components/StartConvo";
 
-import embeddedSystemsHeader from "@/public/images/hero-images/Samrt embedded systems.webp";
+import embeddedSystemsHeader from "@/public/images/hero-images/Smart embedded system page.webp";
 
 const SmartEmbeddedSystems = () => {
   return (

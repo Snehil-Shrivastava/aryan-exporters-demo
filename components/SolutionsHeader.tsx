@@ -21,14 +21,19 @@ const SolutionsHeader = ({
           <h3 className="text-brand-red text-3xl max-md:text-base md:max-lg:text-xl py-5 max-lg:py-2">
             {subHeading}
           </h3>
-          <div className="overflow-hidden rounded-xl xl:hidden">
+          <div className="overflow-hidden rounded-xl xl:hidden relative">
             <Image src={headerImg} alt="" />
           </div>
         </div>
         <p className="max-md:text-sm">{description}</p>
       </div>
-      <div className="flex-1 overflow-hidden rounded-xl max-xl:hidden aspect-3/2">
-        <Image src={headerImg} alt="" />
+      <div className="flex-1 overflow-hidden rounded-xl max-xl:hidden aspect-3/2 relative">
+        <Image
+          src={headerImg}
+          alt=""
+          fill
+          className="object-center object-cover"
+        />
       </div>
     </div>
   );
