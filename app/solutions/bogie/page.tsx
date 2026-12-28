@@ -1,6 +1,7 @@
 import BogieHeader from "@/components/BogieHeader";
 import BogieKeyProducts from "@/components/BogieKeyProducts";
 import BogieProductCatalog from "@/components/BogieProductCatalog";
+import SolutionsBanner from "@/components/SolutionsBanner";
 import StartConvo from "@/components/StartConvo";
 
 const Bogie = () => {
@@ -11,7 +12,7 @@ const Bogie = () => {
         {/* <BogieKeyProducts /> */}
         <BogieProductCatalog />
       </div>
-      <StartConvo />
+      <SolutionsBanner bannerTxt="Railway Bogie" />
     </div>
   );
 };

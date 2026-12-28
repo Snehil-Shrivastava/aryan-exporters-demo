@@ -1,3 +1,4 @@
+import SolutionsBanner from "@/components/SolutionsBanner";
 import SolutionsHeader from "@/components/SolutionsHeader";
 import SolutionsKeyProducts from "@/components/SolutionsKeyProducts";
 import SolutionsProductCatalog from "@/components/SolutionsProductCatalog";
@@ -21,7 +22,7 @@ const Defence = () => {
         {/* <SolutionsKeyProducts keyProducts={DefenceProducts} /> */}
         <SolutionsProductCatalog CATEGORIES={DefenceCategory} />
       </div>
-      <StartConvo />
+      <SolutionsBanner bannerTxt="Defence" />
     </div>
   );
 };

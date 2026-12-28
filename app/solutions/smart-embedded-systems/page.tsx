@@ -1,3 +1,4 @@
+import SolutionsBanner from "@/components/SolutionsBanner";
 import SolutionsHeader from "@/components/SolutionsHeader";
 import StartConvo from "@/components/StartConvo";
 
@@ -14,7 +15,7 @@ const SmartEmbeddedSystems = () => {
           description="We build the sensing, the controller and the enclosure that holds them, for conditions where a commercial unit would not last a season. The advantage of making suspension and making the monitoring on the same site is that we already know what the part is supposed to feel like when it is healthy."
         />
       </div>
-      <StartConvo />
+      <SolutionsBanner bannerTxt="Smart Embedded Systems" />
     </div>
   );
 };

@@ -1,3 +1,4 @@
+import SolutionsBanner from "@/components/SolutionsBanner";
 import SolutionsHeader from "@/components/SolutionsHeader";
 import StartConvo from "@/components/StartConvo";
 
@@ -14,7 +15,7 @@ const PowerElectronics = () => {
           description="Power electronics on rolling stock live a hard life: wide input swings, constant vibration, heat with nowhere to go, and a service interval measured in years. We design and build converters and inverters at Lucknow, on the same site as the laboratory that qualifies them."
         />
       </div>
-      <StartConvo />
+      <SolutionsBanner bannerTxt="Power Electronics" />
     </div>
   );
 };

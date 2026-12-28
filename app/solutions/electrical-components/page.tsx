@@ -1,3 +1,4 @@
+import SolutionsBanner from "@/components/SolutionsBanner";
 import SolutionsHeader from "@/components/SolutionsHeader";
 import SolutionsProductCatalog from "@/components/SolutionsProductCatalog";
 import StartConvo from "@/components/StartConvo";
@@ -17,7 +18,7 @@ const ElectricalComponents = () => {
         />
         <SolutionsProductCatalog CATEGORIES={ElectricalComponentsCategory} />
       </div>
-      <StartConvo />
+      <SolutionsBanner bannerTxt="Electrical Components" />
     </div>
   );
 };

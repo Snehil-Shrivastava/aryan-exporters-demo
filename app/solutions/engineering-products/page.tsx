@@ -1,3 +1,4 @@
+import SolutionsBanner from "@/components/SolutionsBanner";
 import SolutionsHeader from "@/components/SolutionsHeader";
 import SolutionsKeyProducts from "@/components/SolutionsKeyProducts";
 import SolutionsProductCatalog from "@/components/SolutionsProductCatalog";
@@ -22,7 +23,7 @@ const EngineeringProducts = () => {
         {/* <SolutionsKeyProducts keyProducts={EngineeringKeyProducts} /> */}
         <SolutionsProductCatalog CATEGORIES={EngineeringProductsCategory} />
       </div>
-      <StartConvo />
+      <SolutionsBanner bannerTxt="Engineering Products" />
     </div>
   );
 };
