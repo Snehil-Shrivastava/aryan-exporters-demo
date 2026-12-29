@@ -13,6 +13,7 @@ import irisImg from "@/public/images/Iris 1 (copy).png";
 import nablImg from "@/public/images/NABL 1 (copy).png";
 import msme2009lImg from "@/public/images/MSME 2009 1 (copy).png";
 import msme2010lImg from "@/public/images/MSME 2010 1 (copy).png";
+import recognitionImg from "@/public/images/Recognition in Awards.webp";
 
 import teknoloji from "@/public/images/collaborators/AHA Teknoloji.png";
 import rfcomm from "@/public/images/collaborators/RF-Comm.png";
@@ -167,7 +168,7 @@ import story1img from "@/public/images/Air Spring - Success Stories.webp";
 import story2img1 from "@/public/images/CONSTANT CONTACT SIDE BEARER - Success Stories.webp";
 import story2img2 from "@/public/images/CONSTANT CONTACT SIDE BEARER 2 - Success Stories.webp";
 import story3img from "@/public/images/story3img.png";
-import story4img from "@/public/images/story4img.png";
+import story4img from "@/public/images/happy Pad.webp";
 
 import rheomater from "@/public/Rheometer.svg";
 import tensiletest from "@/public/tensiletesting.svg";
@@ -1319,7 +1320,13 @@ export const AboutAwadsandCertificatesData = {
       image: msme2010lImg,
     },
     {
-      title: "ET Industry Change Makers",
+      title:
+        "Featured as Industry Outlook Top 10 Rubber Products Manufacturers - 2021",
+      description: "",
+      image: recognitionImg,
+    },
+    {
+      title: "ET Industry Change Makers 2026",
       description: "",
       image: etindustrychangemakersImg,
     },
@@ -2033,7 +2040,7 @@ export const Story2Arr = {
   storyTitle: "Ending repeat side bearer failures in freight wagons",
   text1:
     "A modular polyurethane and metal design, more than twenty years in service with almost no reported failures.",
-  image: [story2img1, story2img2],
+  image: [story2img2, story2img1],
   tags: [
     "In service since 2005",
     "22 t and 25 t",

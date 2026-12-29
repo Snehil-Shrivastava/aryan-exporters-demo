@@ -1,6 +1,8 @@
 import StartConvo from "@/components/StartConvo";
 import SuccessStoriesSection from "@/components/SuccessStories";
 import SuccessStoriesHeader from "@/components/SuccessStoriesHeader";
+import SuccessStoriesImgFloat from "@/components/SuccessStoriesImgFloat";
+import SuccessStoriesTwoImg from "@/components/SuccessStoriesTwoImg";
 import { Story1Arr, Story2Arr, Story3Arr, Story4Arr } from "@/lib/data";
 
 const SuccessStories = () => {
@@ -22,7 +24,7 @@ const SuccessStories = () => {
           achievementTxt={stories1.achievementTxt}
           tags={stories1.tags}
         />
-        <SuccessStoriesSection
+        {/* <SuccessStoriesSection
           story={stories2.story}
           storyTitle={stories2.storyTitle}
           text1={stories2.text1}
@@ -35,8 +37,22 @@ const SuccessStories = () => {
           challengeColSpan="xl:col-span-2"
           bgColor="bg-[#F5F5F5]"
           opportunityBesideImage
+        /> */}
+        <SuccessStoriesTwoImg
+          story={stories2.story}
+          storyTitle={stories2.storyTitle}
+          text1={stories2.text1}
+          image={stories2.image}
+          opportunityTxt={stories2.oppportunityTxt}
+          challengeTxt={stories2.challengeTxt}
+          achievementTxt={stories2.achievementTxt}
+          tags={stories2.tags}
+          // opportunityColSpan="xl:col-span-2"
+          // challengeColSpan="xl:col-span-2"
+          bgColor="bg-[#F5F5F5]"
+          // opportunityBesideImage
         />
-        <SuccessStoriesSection
+        {/* <SuccessStoriesSection
           story={stories3.story}
           storyTitle={stories3.storyTitle}
           text1={stories3.text1}
@@ -46,8 +62,19 @@ const SuccessStories = () => {
           achievementTxt={stories3.achievementTxt}
           tags={stories3.tags}
           tagsColSpan="xl:col-span-2"
+        /> */}
+        <SuccessStoriesImgFloat
+          story={stories3.story}
+          storyTitle={stories3.storyTitle}
+          text1={stories3.text1}
+          image={stories3.image}
+          opportunityTxt={stories3.oppportunityTxt}
+          challengeTxt={stories3.challengeTxt}
+          achievementTxt={stories3.achievementTxt}
+          tags={stories3.tags}
+          // tagsColSpan="xl:col-span-2"
         />
-        <SuccessStoriesSection
+        {/* <SuccessStoriesSection
           story={stories4.story}
           storyTitle={stories4.storyTitle}
           text1={stories4.text1}
@@ -59,6 +86,20 @@ const SuccessStories = () => {
           achievementColSpan="xl:col-span-2"
           tagsColSpan="xl:col-span-2"
           bgColor="bg-[#F5F5F5]"
+        /> */}
+        <SuccessStoriesImgFloat
+          story={stories4.story}
+          storyTitle={stories4.storyTitle}
+          text1={stories4.text1}
+          image={stories4.image}
+          opportunityTxt={stories4.oppportunityTxt}
+          achievementTxt={stories4.achievementTxt}
+          tags={stories4.tags}
+          // opportunityColSpan="xl:col-span-2"
+          // achievementColSpan="xl:col-span-2"
+          // tagsColSpan="xl:col-span-2"
+          bgColor="bg-[#F5F5F5]"
+          float="left"
         />
       </div>
       <StartConvo marginTop="mt-0" />

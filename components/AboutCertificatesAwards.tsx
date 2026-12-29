@@ -57,7 +57,7 @@ const AboutCertificatesAwards = () => {
           </h3>
           <hr className="flex-1 opacity-30" />
         </div>
-        <div className="grid grid-cols-3 max-sm:grid-cols-1 sm:max-lg:grid-cols-2 max-lg:gap-12 gap-20 py-20 mx-auto">
+        <div className="grid grid-cols-4 max-sm:grid-cols-1 sm:max-lg:grid-cols-2 max-lg:gap-12 gap-20 py-20 mx-auto">
           {awardsData.map((award, index) => (
             <div
               key={index}
@@ -73,7 +73,7 @@ const AboutCertificatesAwards = () => {
                 />
               </div>
               <div className="max-lg:text-center">
-                <h3 className="font-bold text-2xl mb-2 max-xl:text-lg xl:max-2xl:text-xl">
+                <h3 className="font-bold text-2xl mb-2 max-xl:text-lg xl:max-2xl:text-xl text-center">
                   {award.title}
                 </h3>
                 {/* <p className="max-lg:text-sm">{award.description}</p> */}
