@@ -3,7 +3,7 @@ import capabiltiesHeaderImg from "@/public/images/capabilities/Capabilities Head
 
 const CapabilitesHeader = () => {
   return (
-    <section className="px-10 max-lg:px-4 max-w-[1920px] mx-auto w-full">
+    <section className="px-10 max-lg:px-4 max-w-[1920px] mx-auto w-full py-15">
       <div className="overflow-hidden mb-15 max-lg:mb-8 relative text-white rounded-2xl px-25 py-15 max-xl:px-10 max-xl:py-10 min-h-80 flex flex-col justify-center">
         <Image
           src={capabiltiesHeaderImg}
