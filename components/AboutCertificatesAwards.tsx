@@ -69,11 +69,11 @@ const AboutCertificatesAwards = () => {
                   alt={award.title}
                   fill
                   sizes="(min-width: 768px) 192px, 160px"
-                  className="object-contain"
+                  className={`object-contain ${award.description === "featured2021" ? "scale-150" : ""}`}
                 />
               </div>
               <div className="max-lg:text-center">
-                <h3 className="font-bold text-2xl mb-2 max-xl:text-lg xl:max-2xl:text-xl text-center">
+                <h3 className="font-bold text-xl mb-2 max-xl:text-lg xl:max-2xl:text-xl text-center">
                   {award.title}
                 </h3>
                 {/* <p className="max-lg:text-sm">{award.description}</p> */}

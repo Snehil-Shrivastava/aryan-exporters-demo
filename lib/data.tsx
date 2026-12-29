@@ -1322,7 +1322,7 @@ export const AboutAwadsandCertificatesData = {
     {
       title:
         "Featured as Industry Outlook Top 10 Rubber Products Manufacturers - 2021",
-      description: "",
+      description: "featured2021",
       image: recognitionImg,
     },
     {
