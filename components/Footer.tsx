@@ -97,11 +97,11 @@ const Footer = () => {
         </div>
       </div>
       <hr className="opacity-40" />
-      <div className="flex justify-between items-center pt-8 max-lg:py-4">
+      <div className="flex max-md:flex-col max-md:gap-y-6 justify-between items-center pt-8 max-lg:py-4">
         <p className="text-center">
           &copy; &nbsp; Aryan Exporters Private Limited
         </p>
-        <div className="flex justify-around items-center gap-10">
+        <div className="flex justify-around items-center gap-10 max-lg:text-sm max-lg:gap-5">
           <Link href={"#"} className="hover:underline">
             Terms and conditions
           </Link>

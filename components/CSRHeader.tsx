@@ -9,7 +9,7 @@ const CSRHeader = () => {
           src={csrHeaderImg}
           alt=""
           fill
-          className="object-cover object-[center_60%]"
+          className="object-cover object-[center_60%] max-lg:object-right"
         />
         <div className="absolute inset-0 bg-linear-to-r from-brand-red from-10% via-brand-red/70 to-transparent" />
         <div className="relative z-10">

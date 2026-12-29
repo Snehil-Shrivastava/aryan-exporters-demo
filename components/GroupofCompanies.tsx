@@ -19,10 +19,9 @@ const GroupofCompanies = () => {
         <div className="flex flex-col items-center gap-10 justify-between lg:max-xl:flex-1">
           <div className="flex items-center gap-5 col-span-6 h-22">
             <Image src={aryanlogo} alt="" className="w-12" />
-            <h2 className="font-mirano text-brand-red uppercase text-xl leading-5.5">
+            <h2 className="font-mirano text-brand-blue uppercase text-xl leading-5.5 flex flex-col">
               <span className="font-bold">Aryan Exporters</span>
-              <br />
-              Pvt Ltd
+              <span>pvt ltd.</span>
             </h2>
           </div>
         </div>

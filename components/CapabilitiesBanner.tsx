@@ -4,7 +4,7 @@ const CapabilitiesBanner = () => {
       <div className="max-w-[1920px] mx-auto px-10 grid grid-cols-3 max-md:grid-cols-1 md:max-lg:grid-cols-2 max-lg:gap-y-15 gap-x-15 justify-center">
         <div className="border-l-4 border-white pl-6 max-w-87.5 max-xl:text-sm flex flex-col justify-center">
           <h4 className="font-bold text-xl mb-2 max-lg:text-base">
-            ISO 9001:2015
+            ISO 9001 : 2015
           </h4>
           <p>
             DNV, certificate C899464. First certified 18 May 1999, current
