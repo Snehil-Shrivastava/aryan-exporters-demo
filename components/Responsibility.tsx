@@ -1,6 +1,7 @@
 import Image from "next/image";
 import environment from "@/public/images/Lanidng-page-CSR-3.JPG.webp";
-import healthcare from "@/public/images/Landing-page-CSR-1.JPG.webp";
+import healthcare from "@/public/images/Landing-page-CSR-1.webp";
+import spirituality from "@/public/images/Spirituality CSR_converted.webp";
 import Link from "next/link";
 
 const Responsibility = () => {
@@ -62,7 +63,7 @@ const Responsibility = () => {
         <Link href="/csr/#the temple" className="flex-1">
           <div className="relative w-full aspect-12/6">
             <Image
-              src={healthcare}
+              src={spirituality}
               alt="healthcare"
               fill
               className="object-cover"
@@ -73,8 +74,8 @@ const Responsibility = () => {
               Spirituality
             </h3>
             <p className="text-xs md:text-sm lg:text-base 2xl:text-lg leading-relaxed">
-              Lorem ipsum dolor sit amet consectetur adipiscing elit. Dolor sit
-              amet consectetur adipiscing elit quisque faucibus.
+              We believe in a holistic approach of living a simple life with
+              high thinking, spirituality is the key to our existence.
             </p>
           </div>
         </Link>
