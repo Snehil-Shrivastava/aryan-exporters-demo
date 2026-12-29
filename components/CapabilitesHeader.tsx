@@ -1,5 +1,5 @@
 import Image from "next/image";
-import capabiltiesHeaderImg from "@/public/images/capabilities/capabilities-header.jpg";
+import capabiltiesHeaderImg from "@/public/images/capabilities/Capabilities Header.webp";
 
 const CapabilitesHeader = () => {
   return (

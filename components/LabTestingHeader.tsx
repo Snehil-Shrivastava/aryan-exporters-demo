@@ -1,5 +1,5 @@
 import Image from "next/image";
-import labTestingHeader from "@/public/images/lab-testing-header.png";
+import labTestingHeader from "@/public/images/lab-testing-header(1).webp";
 import aboutHeroImg from "@/public/images/NABL Lab Testing Header Image.webp";
 
 const LabTestingHeader = () => {

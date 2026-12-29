@@ -185,7 +185,7 @@ import communityImg from "@/public/images/CSR_community.png";
 import templeImg from "@/public/images/CSR_temple.png";
 
 import stage1Img from "@/public/images/capabilities_stage1.png";
-import stage2Img from "@/public/images/capabilities_stage2.png";
+import stage2Img from "@/public/images/Capabilities - Manufacture.webp";
 import stage3Img from "@/public/images/capabilities_stage3.png";
 
 import zedcertificateImg from "@/public/images/zedcertified.png";
