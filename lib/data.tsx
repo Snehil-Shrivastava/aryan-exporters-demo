@@ -1062,49 +1062,49 @@ export const BogieCategory: Category[] = [
       },
     ],
   },
-  {
-    id: "track",
-    label: "Track",
-    items: [
-      {
-        name: "Track under-rail pad",
-        modalHeading: "Thermoplastic polyurethane (TPU) track pads",
-        image: trackunderrailpad,
-        details: (
-          <>
-            <li className="space-y-1">
-              <p className="font-semibold">Primary Application:</p>
-              <p>
-                sit between the steel rail and the sleeper or baseplate to
-                cushion loads, dampen vibration, and protect track components.
-              </p>
-            </li>
-            <li className="space-y-1">
-              <p className="font-semibold">High strength and elasticity:</p>
-              <p>
-                Combines load-bearing strength, high impact resistance, and good
-                elasticity so pads flex under stress and return to shape.
-              </p>
-            </li>
-            <li className="space-y-1">
-              <p className="font-semibold">Abrasion and weather resistance:</p>
-              <p>
-                Resists wear, weathering, and chemicals under heavy, continuous
-                rail operation.
-              </p>
-            </li>
-            <li className="space-y-1">
-              <p className="font-semibold">Longer component life:</p>
-              <p>
-                Helps reduce wear on rails, sleepers, and fastenings, extending
-                maintenance intervals
-              </p>
-            </li>
-          </>
-        ),
-      },
-    ],
-  },
+  // {
+  //   id: "track",
+  //   label: "Track",
+  //   items: [
+  //     {
+  //       name: "Track under-rail pad",
+  //       modalHeading: "Thermoplastic polyurethane (TPU) track pads",
+  //       image: trackunderrailpad,
+  //       details: (
+  //         <>
+  //           <li className="space-y-1">
+  //             <p className="font-semibold">Primary Application:</p>
+  //             <p>
+  //               sit between the steel rail and the sleeper or baseplate to
+  //               cushion loads, dampen vibration, and protect track components.
+  //             </p>
+  //           </li>
+  //           <li className="space-y-1">
+  //             <p className="font-semibold">High strength and elasticity:</p>
+  //             <p>
+  //               Combines load-bearing strength, high impact resistance, and good
+  //               elasticity so pads flex under stress and return to shape.
+  //             </p>
+  //           </li>
+  //           <li className="space-y-1">
+  //             <p className="font-semibold">Abrasion and weather resistance:</p>
+  //             <p>
+  //               Resists wear, weathering, and chemicals under heavy, continuous
+  //               rail operation.
+  //             </p>
+  //           </li>
+  //           <li className="space-y-1">
+  //             <p className="font-semibold">Longer component life:</p>
+  //             <p>
+  //               Helps reduce wear on rails, sleepers, and fastenings, extending
+  //               maintenance intervals
+  //             </p>
+  //           </li>
+  //         </>
+  //       ),
+  //     },
+  //   ],
+  // },
 ];
 
 export const BogieKeyProducts = [
@@ -1405,104 +1405,64 @@ export const Partners = [
 
 export const Customers = [
   {
-    id: "banaraslocomotive",
-    img: banaraslocomotive2,
-  },
-  {
-    id: "beml",
-    img: beml2,
-  },
-  {
-    id: "bhel",
-    img: bhel2,
-  },
-  {
-    id: "bhilaiengworks",
-    img: bhilaiengworks,
-  },
-  {
-    id: "brandalloys",
-    img: brandalloys2,
-  },
-  {
-    id: "chitaranjanlocomotive",
-    img: chitaranjanlocomotive2,
-  },
-  {
-    id: "electromagneticfoundrygujrat",
-    img: electromagneticfoundrygujrat,
-  },
-  {
-    id: "indiannavy",
-    img: indiannavy2,
-  },
-  {
-    id: "integratedcoachfactory",
-    img: integratedcoachfactory2,
-  },
-  {
-    id: "jupiterwagons",
-    img: jupiterwagons2,
-  },
-  {
-    id: "melbrowengworkspvtltd",
-    img: melbrowengworkspvtltd,
-  },
-  {
-    id: "indiandefence",
-    img: indiandefence2,
-  },
-  {
-    id: "moderncoachfactory",
-    img: moderncoachfactory2,
-  },
-  {
-    id: "nfforgings",
-    img: nfforgings,
-  },
-  {
-    id: "ntpc",
-    img: ntpc,
-  },
-  {
-    id: "ongc",
-    img: ongc,
-  },
-  {
-    id: "orientsteel",
-    img: orientsteel,
-  },
-  {
-    id: "orientalfoundry",
-    img: orientalfoundry,
-  },
-  {
-    id: "patialalocomotiveworks",
-    img: patialalocomotiveworks2,
-  },
-  {
-    id: "rvcasting",
-    img: rvcasting,
+    id: "zonalrailways",
+    img: indianrailways2,
   },
   {
     id: "railcoachfactory",
     img: railcoachfactory2,
   },
   {
-    id: "ranekaindustries",
-    img: ranekaindustries,
+    id: "integratedcoachfactory",
+    img: integratedcoachfactory2,
   },
   {
-    id: "kedarmetalfoundries",
-    img: kedarmetalfoundries,
+    id: "moderncoachfactory",
+    img: moderncoachfactory2,
   },
   {
-    id: "aanjaneyrailpvtltd",
-    img: aanjaneyrailpvtltd,
+    id: "banaraslocomotive",
+    img: banaraslocomotive2,
+  },
+  {
+    id: "patialalocomotiveworks",
+    img: patialalocomotiveworks2,
+  },
+  {
+    id: "chitaranjanlocomotive",
+    img: chitaranjanlocomotive2,
+  },
+  {
+    id: "melbrowengworkspvtltd",
+    img: melbrowengworkspvtltd,
+  },
+  {
+    id: "nfforgings",
+    img: nfforgings,
+  },
+  {
+    id: "brandalloys",
+    img: brandalloys2,
+  },
+  {
+    id: "orientalfoundry",
+    img: orientalfoundry,
+  },
+  {
+    id: "orientsteel",
+    img: orientsteel,
   },
   {
     id: "sienaeng",
     img: sienaeng,
+  },
+  {
+    id: "ranekaindustries",
+    img: ranekaindustries,
+  },
+  {
+    id: "jupiterwagons",
+    img: jupiterwagons2,
   },
   {
     id: "texmacorailraipur",
@@ -1517,8 +1477,48 @@ export const Customers = [
     img: titagarhrailsystem2,
   },
   {
-    id: "zonalrailways",
-    img: indianrailways2,
+    id: "bhilaiengworks",
+    img: bhilaiengworks,
+  },
+  {
+    id: "rvcasting",
+    img: rvcasting,
+  },
+  {
+    id: "electromagneticfoundrygujrat",
+    img: electromagneticfoundrygujrat,
+  },
+  {
+    id: "kedarmetalfoundries",
+    img: kedarmetalfoundries,
+  },
+  {
+    id: "aanjaneyrailpvtltd",
+    img: aanjaneyrailpvtltd,
+  },
+  {
+    id: "ongc",
+    img: ongc,
+  },
+  {
+    id: "ntpc",
+    img: ntpc,
+  },
+  {
+    id: "bhel",
+    img: bhel2,
+  },
+  {
+    id: "beml",
+    img: beml2,
+  },
+  {
+    id: "indiandefence",
+    img: indiandefence2,
+  },
+  {
+    id: "indiannavy",
+    img: indiannavy2,
   },
 ];
 
@@ -1605,104 +1605,64 @@ export const OurPartnersLogos = {
     //   name: "titagarhrailsystem",
     // },
     {
-      name: "banaraslocomotive",
-      img: banaraslocomotive2,
-    },
-    {
-      name: "beml",
-      img: beml2,
-    },
-    {
-      name: "bhel",
-      img: bhel2,
-    },
-    {
-      name: "bhilaiengworks",
-      img: bhilaiengworks,
-    },
-    {
-      name: "brandalloys",
-      img: brandalloys2,
-    },
-    {
-      name: "chitaranjanlocomotive",
-      img: chitaranjanlocomotive2,
-    },
-    {
-      name: "electromagneticfoundrygujrat",
-      img: electromagneticfoundrygujrat,
-    },
-    {
-      name: "indiannavy",
-      img: indiannavy2,
-    },
-    {
-      name: "integratedcoachfactory",
-      img: integratedcoachfactory2,
-    },
-    {
-      name: "jupiterwagons",
-      img: jupiterwagons2,
-    },
-    {
-      name: "melbrowengworkspvtltd",
-      img: melbrowengworkspvtltd,
-    },
-    {
-      name: "indiandefence",
-      img: indiandefence2,
-    },
-    {
-      name: "moderncoachfactory",
-      img: moderncoachfactory2,
-    },
-    {
-      name: "nfforgings",
-      img: nfforgings,
-    },
-    {
-      name: "ntpc",
-      img: ntpc,
-    },
-    {
-      name: "ongc",
-      img: ongc,
-    },
-    {
-      name: "orientsteel",
-      img: orientsteel,
-    },
-    {
-      name: "orientalfoundry",
-      img: orientalfoundry,
-    },
-    {
-      name: "patialalocomotiveworks",
-      img: patialalocomotiveworks2,
-    },
-    {
-      name: "rvcasting",
-      img: rvcasting,
+      name: "zonalrailways",
+      img: indianrailways2,
     },
     {
       name: "railcoachfactory",
       img: railcoachfactory2,
     },
     {
-      name: "ranekaindustries",
-      img: ranekaindustries,
+      name: "integratedcoachfactory",
+      img: integratedcoachfactory2,
     },
     {
-      name: "kedarmetalfoundries",
-      img: kedarmetalfoundries,
+      name: "moderncoachfactory",
+      img: moderncoachfactory2,
     },
     {
-      name: "aanjaneyrailpvtltd",
-      img: aanjaneyrailpvtltd,
+      name: "banaraslocomotive",
+      img: banaraslocomotive2,
+    },
+    {
+      name: "patialalocomotiveworks",
+      img: patialalocomotiveworks2,
+    },
+    {
+      name: "chitaranjanlocomotive",
+      img: chitaranjanlocomotive2,
+    },
+    {
+      name: "melbrowengworkspvtltd",
+      img: melbrowengworkspvtltd,
+    },
+    {
+      name: "nfforgings",
+      img: nfforgings,
+    },
+    {
+      name: "brandalloys",
+      img: brandalloys2,
+    },
+    {
+      name: "orientalfoundry",
+      img: orientalfoundry,
+    },
+    {
+      name: "orientsteel",
+      img: orientsteel,
     },
     {
       name: "sienaeng",
       img: sienaeng,
+    },
+    {
+      name: "ranekaindustries",
+      img: ranekaindustries,
+    },
+    {
+      name: "jupiterwagons",
+      img: jupiterwagons2,
     },
     {
       name: "texmacorailraipur",
@@ -1717,8 +1677,48 @@ export const OurPartnersLogos = {
       img: titagarhrailsystem2,
     },
     {
-      name: "zonalrailways",
-      img: indianrailways2,
+      name: "bhilaiengworks",
+      img: bhilaiengworks,
+    },
+    {
+      name: "rvcasting",
+      img: rvcasting,
+    },
+    {
+      name: "electromagneticfoundrygujrat",
+      img: electromagneticfoundrygujrat,
+    },
+    {
+      name: "kedarmetalfoundries",
+      img: kedarmetalfoundries,
+    },
+    {
+      name: "aanjaneyrailpvtltd",
+      img: aanjaneyrailpvtltd,
+    },
+    {
+      name: "ongc",
+      img: ongc,
+    },
+    {
+      name: "ntpc",
+      img: ntpc,
+    },
+    {
+      name: "bhel",
+      img: bhel2,
+    },
+    {
+      name: "beml",
+      img: beml2,
+    },
+    {
+      name: "indiandefence",
+      img: indiandefence2,
+    },
+    {
+      name: "indiannavy",
+      img: indiannavy2,
     },
   ],
   technology: [
