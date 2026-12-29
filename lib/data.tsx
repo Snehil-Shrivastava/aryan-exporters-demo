@@ -1517,85 +1517,201 @@ export const Customers = [
 
 export const OurPartnersLogos = {
   customers: [
+    // {
+    //   img: banaraslocomotive,
+    //   name: "banaraslocomotive",
+    // },
+    // {
+    //   img: beml,
+    //   name: "beml",
+    // },
+    // {
+    //   img: bhel,
+    //   name: "bhel",
+    // },
+    // {
+    //   img: brandalloys,
+    //   name: "brandalloys",
+    // },
+    // {
+    //   img: chitaranjanlocomotive,
+    //   name: "chitaranjanlocomotive",
+    // },
+    // {
+    //   img: indiandefence,
+    //   name: "indiandefence",
+    // },
+    // {
+    //   img: indiannavy,
+    //   name: "indiannavy",
+    // },
+    // {
+    //   img: indianrailways,
+    //   name: "indianrailways",
+    // },
+    // {
+    //   img: integratedcoachfactory,
+    //   name: "integratedcoachfactory",
+    // },
+    // {
+    //   img: jupiterwagons,
+    //   name: "jupiterwagons",
+    // },
+    // {
+    //   img: lnt,
+    //   name: "lnt",
+    // },
+    // {
+    //   img: mazagoandock,
+    //   name: "mazagoandock",
+    // },
+    // {
+    //   img: moderncoachfactory,
+    //   name: "moderncoachfactory",
+    // },
+    // {
+    //   img: nalco,
+    //   name: "nalco",
+    // },
+    // {
+    //   img: patialalocomotiveworks,
+    //   name: "patialalocomotiveworks",
+    // },
+    // {
+    //   img: railcoachfactory,
+    //   name: "railcoachfactory",
+    // },
+    // {
+    //   img: rdso,
+    //   name: "rdso",
+    // },
+    // {
+    //   img: rdso2,
+    //   name: "rdso2",
+    // },
+    // {
+    //   img: texmacorail,
+    //   name: "texmacorail",
+    // },
+    // {
+    //   img: titagarhrailsystem,
+    //   name: "titagarhrailsystem",
+    // },
     {
-      img: banaraslocomotive,
       name: "banaraslocomotive",
+      img: banaraslocomotive2,
     },
     {
-      img: beml,
       name: "beml",
+      img: beml2,
     },
     {
-      img: bhel,
       name: "bhel",
+      img: bhel2,
     },
     {
-      img: brandalloys,
+      name: "bhilaiengworks",
+      img: bhilaiengworks,
+    },
+    {
       name: "brandalloys",
+      img: brandalloys2,
     },
     {
-      img: chitaranjanlocomotive,
       name: "chitaranjanlocomotive",
+      img: chitaranjanlocomotive2,
     },
     {
-      img: indiandefence,
-      name: "indiandefence",
+      name: "electromagneticfoundrygujrat",
+      img: electromagneticfoundrygujrat,
     },
     {
-      img: indiannavy,
       name: "indiannavy",
+      img: indiannavy2,
     },
     {
-      img: indianrailways,
-      name: "indianrailways",
-    },
-    {
-      img: integratedcoachfactory,
       name: "integratedcoachfactory",
+      img: integratedcoachfactory2,
     },
     {
-      img: jupiterwagons,
       name: "jupiterwagons",
+      img: jupiterwagons2,
     },
     {
-      img: lnt,
-      name: "lnt",
+      name: "melbrowengworkspvtltd",
+      img: melbrowengworkspvtltd,
     },
     {
-      img: mazagoandock,
-      name: "mazagoandock",
+      name: "indiandefence",
+      img: indiandefence2,
     },
     {
-      img: moderncoachfactory,
       name: "moderncoachfactory",
+      img: moderncoachfactory2,
     },
     {
-      img: nalco,
-      name: "nalco",
+      name: "nfforgings",
+      img: nfforgings,
     },
     {
-      img: patialalocomotiveworks,
+      name: "ntpc",
+      img: ntpc,
+    },
+    {
+      name: "ongc",
+      img: ongc,
+    },
+    {
+      name: "orientsteel",
+      img: orientsteel,
+    },
+    {
+      name: "orientalfoundry",
+      img: orientalfoundry,
+    },
+    {
       name: "patialalocomotiveworks",
+      img: patialalocomotiveworks2,
     },
     {
-      img: railcoachfactory,
+      name: "rvcasting",
+      img: rvcasting,
+    },
+    {
       name: "railcoachfactory",
+      img: railcoachfactory2,
     },
     {
-      img: rdso,
-      name: "rdso",
+      name: "ranekaindustries",
+      img: ranekaindustries,
     },
     {
-      img: rdso2,
-      name: "rdso2",
+      name: "kedarmetalfoundries",
+      img: kedarmetalfoundries,
     },
     {
-      img: texmacorail,
-      name: "texmacorail",
+      name: "aanjaneyrailpvtltd",
+      img: aanjaneyrailpvtltd,
     },
     {
-      img: titagarhrailsystem,
+      name: "sienaeng",
+      img: sienaeng,
+    },
+    {
+      name: "texmacorailraipur",
+      img: texmacorailraipur,
+    },
+    {
+      name: "texmacorailkolkata",
+      img: texmacorailkolkata,
+    },
+    {
       name: "titagarhrailsystem",
+      img: titagarhrailsystem2,
+    },
+    {
+      name: "zonalrailways",
+      img: indianrailways2,
     },
   ],
   technology: [
