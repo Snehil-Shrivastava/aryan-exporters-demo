@@ -40,8 +40,8 @@ const ContactHeader = () => {
             <div className="bg-[#f5f5f5] rounded-lg px-6 py-3 col-span-2 border border-neutral-300">
               <h4 className="font-bold text-lg mb-1">Laboratory</h4>
               <p className="opacity-80 text-sm">
-                B-1 Industrial Area, Amausi. NABL accredited to ISO/IEC
-                17025:2017, certificate NABLT0726UP18835.
+                B-1 Industrial Area, Amausi, Lucknow 226008, Uttar Pradesh,
+                India
               </p>
             </div>
             <div className="bg-[#f5f5f5] rounded-lg px-6 py-3 col-span-2 border border-neutral-300">
