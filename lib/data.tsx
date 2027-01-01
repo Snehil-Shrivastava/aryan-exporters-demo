@@ -193,6 +193,21 @@ import zedcertificateImg from "@/public/images/zedcertified.png";
 import etindustrychangemakersImg from "@/public/images/et_industry_change_makers.png";
 import { JSX, ReactNode } from "react";
 
+export type LabTestingTest = {
+  test: string;
+  method: string;
+};
+
+export type LabTestingMaterial = {
+  material: string;
+  tests: LabTestingTest[];
+};
+
+export type LabTestingDiscipline = {
+  discipline: string;
+  materials: LabTestingMaterial[];
+};
+
 type ProductItem = {
   name: string;
   modalHeading?: string;
@@ -2308,48 +2323,290 @@ export const LabTestingEquipmentData = [
   },
 ];
 
-export const LabTestingTests = [
+// export const LabTestingTests = [
+//   {
+//     property: "Mechanical",
+//     test: [
+//       "Tensile strength and elongation",
+//       "Tear strength",
+//       "Hardness",
+//       "Compression set",
+//       "Load and deflection",
+//     ],
+//     method: [
+//       "ASTM D412 / ISO 37",
+//       "ASTM D624",
+//       "ASTM D2240 / ISO 7619",
+//       "ASTM D395",
+//       "To customer specification",
+//     ],
+//   },
+//   {
+//     property: "Cure and processing",
+//     test: ["Cure behaviour"],
+//     method: ["ASTM D5289 / ISO 6502"],
+//   },
+//   {
+//     property: "Ageing",
+//     test: ["Accelerated heat ageing", "Low temperature behaviour"],
+//     method: ["ASTM D573", "ASTM D1329 / D2137"],
+//   },
+//   {
+//     property: "Bonded parts",
+//     test: ["Rubber to metal adhesion"],
+//     method: ["ASTM D429"],
+//   },
+//   {
+//     property: "Endurance",
+//     test: ["Fatigue to a set number of cycles"],
+//     method: ["To customer specification"],
+//   },
+//   {
+//     property: "Material identification",
+//     test: ["Specific gravity, ash, polymer identification"],
+//     method: ["ASTM D297 and related"],
+//   },
+// ];
+
+export const LabTestingTests: LabTestingDiscipline[] = [
   {
-    property: "Mechanical",
-    test: [
-      "Tensile strength and elongation",
-      "Tear strength",
-      "Hardness",
-      "Compression set",
-      "Load and deflection",
+    discipline: "Chemical-Adhesives",
+    materials: [
+      {
+        material: "Paints, Varnishes & Lacquers Related Liquid Materials",
+        tests: [
+          {
+            test: "Ford Viscosity (Cup B4)",
+            method: "ASTM D1200",
+          },
+        ],
+      },
     ],
-    method: [
-      "ASTM D412 / ISO 37",
-      "ASTM D624",
-      "ASTM D2240 / ISO 7619",
-      "ASTM D395",
-      "To customer specification",
+  },
+  {
+    discipline: "Chemical-Corrosion Tests",
+    materials: [
+      {
+        material: "Painted & Coated Metals",
+        tests: [
+          {
+            test: "Salt Spray Test (NSS)",
+            method: "ASTM B117",
+          },
+        ],
+      },
     ],
   },
   {
-    property: "Cure and processing",
-    test: ["Cure behaviour"],
-    method: ["ASTM D5289 / ISO 6502"],
-  },
-  {
-    property: "Ageing",
-    test: ["Accelerated heat ageing", "Low temperature behaviour"],
-    method: ["ASTM D573", "ASTM D1329 / D2137"],
-  },
-  {
-    property: "Bonded parts",
-    test: ["Rubber to metal adhesion"],
-    method: ["ASTM D429"],
-  },
-  {
-    property: "Endurance",
-    test: ["Fatigue to a set number of cycles"],
-    method: ["To customer specification"],
-  },
-  {
-    property: "Material identification",
-    test: ["Specific gravity, ash, polymer identification"],
-    method: ["ASTM D297 and related"],
+    discipline: "Chemical- Rubber & Rubber Products",
+    materials: [
+      {
+        material: "Natural Rubber",
+        tests: [
+          { test: "Swelling Test", method: "ASTM D471" },
+          {
+            test: "Abrasion Resistance",
+            method: "ASTM D5963 / IS 3400 (Part 3)",
+          },
+          {
+            test: "Accelerated Ageing",
+            method: "ASTM D573 / IS 3400 (Part 4)",
+          },
+          {
+            test: "Ash Content",
+            method: "ASTM D4574 / IS 3660 (Part 3)",
+          },
+          {
+            test: "Compression Set (Relative Residual Deformation)",
+            method: "ASTM D395 / IS 3400 (Part 10, Section 1)",
+          },
+          {
+            test: "Elongation at Break",
+            method: "ASTM D412 / IS 3400 (Part 1)",
+          },
+          {
+            test: "Impact Rebound Resilience Test",
+            method: "ASTM D2632 / IS 3400 (Part 11)",
+          },
+          {
+            test: "Mooney Viscosity (Pre-Vulcanization)",
+            method: "ISO 289-1",
+          },
+          {
+            test: "Relative Density",
+            method: "ASTM D297 / IS 3400 (Part 9)",
+          },
+          {
+            test: "Resistance to Ozone Cracking (Static and Dynamic Strain Test)",
+            method: "ISO 1431-1",
+          },
+          {
+            test: "Rheological Properties (MDR)",
+            method: "ISO 6502-3",
+          },
+          {
+            test: "Rubber Deterioration - Ozone Environment (Triangular Specimens)",
+            method: "ASTM D1171",
+          },
+          {
+            test: "Rubber Deterioration (Ozone Environment)",
+            method: "ASTM D1149",
+          },
+          {
+            test: "Rubber to Metal Bond strength",
+            method: "ASTM D429 / IS 3400 (Part 14, Section 2)",
+          },
+          {
+            test: "Tear Strength",
+            method: "ASTM D624 / IS 3400 (Part 12)",
+          },
+          { test: "Tension Set", method: "IS 3400 (Part 13)" },
+          {
+            test: "Ultimate Tensile Strength",
+            method: "ASTM D412 / IS 3400 (Part 1)",
+          },
+        ],
+      },
+      {
+        material: "Natural Rubber & Products",
+        tests: [
+          {
+            test: "Hardness Test (Shore A)",
+            method: "ASTM D2240 / IS 3400 (Part 2, Section 4)",
+          },
+        ],
+      },
+      {
+        material: "Natural Rubber (Vulcanized)",
+        tests: [
+          {
+            test: "Effect of Liquids",
+            method: "IS 3400 (Part 6)",
+          },
+          {
+            test: "Polymer Identification",
+            method: "IS 3400 (Part 22)",
+          },
+        ],
+      },
+      {
+        material: "E-Beam Cables",
+        tests: [
+          {
+            test: "High Voltage Test (Water Immersion Test)",
+            method: "IS 10810 (Part 45)",
+          },
+          {
+            test: "Insulation Resistance Test",
+            method: "IS 10810 (Part 43)",
+          },
+        ],
+      },
+      {
+        material: "Cast Polyurethane Products",
+        tests: [
+          {
+            test: "Accelerated Ageing",
+            method: "ASTM D573 / IS 3400 (Part 4)",
+          },
+          {
+            test: "Ash Content",
+            method: "ASTM D4574 / IS 3660 (Part 3)",
+          },
+          {
+            test: "Compression Set (Relative Residual Deformation)",
+            method: "ASTM D395 / IS 3400 (Part 10, Section 1)",
+          },
+          {
+            test: "Elongation at Break",
+            method: "ASTM D412 / IS 3400 (Part 1)",
+          },
+          {
+            test: "Hardness Test (Shore A)",
+            method: "ASTM D2240 / IS 3400 (Part 2, Section 4)",
+          },
+          {
+            test: "Hydrolysis Resistance Test",
+            method: "ASTM D3690",
+          },
+          {
+            test: "Impact Rebound Resilience Test",
+            method: "ASTM D2632 / IS 3400 (Part 11)",
+          },
+          {
+            test: "Relative Density",
+            method: "ASTM D297 / IS 3400 (Part 9)",
+          },
+          {
+            test: "Tear Strength",
+            method: "ASTM D624 / IS 3400 (Part 12)",
+          },
+          { test: "Tension Set", method: "IS 3400 (Part 13)" },
+          {
+            test: "Ultimate Tensile Strength",
+            method: "ASTM D412 / IS 3400 (Part 1)",
+          },
+        ],
+      },
+      {
+        material: "Thermoplastic Elastomer",
+        tests: [
+          {
+            test: "Melting Point",
+            method: "ASTM E324",
+          },
+          {
+            test: "Ash Content",
+            method: "IS : 3660 Part-3 / ASTM D4574",
+          },
+          {
+            test: "Accelerated Ageing",
+            method: "ASTM D573",
+          },
+          {
+            test: "Compression Set (Relative Residual Deformation)",
+            method: "ASTM D395 / IS 3400 (Part 10, Section 1)",
+          },
+          {
+            test: "Elongation at Break",
+            method: "ASTM D412 / IS 3400 (Part 1)",
+          },
+          {
+            test: "Hardness Test (Shore A )",
+            method: "ASTM D2240 / IS 3400 (Part 2, Section 4)",
+          },
+          {
+            test: "Hardness Test (Shore D)",
+            method: "IS 3400 (Part 2, Section 4) / ASTM D2240",
+          },
+          {
+            test: "Hydrolysis Resistance Test",
+            method: "ASTM D3690",
+          },
+          {
+            test: "Impact Rebound Resilience",
+            method: "ASTM D2632 / IS 3400 (Part 11)",
+          },
+          {
+            test: "Relative Density",
+            method: "IS 3400 (Part 9)",
+          },
+          {
+            test: "Tear Strength",
+            method: "ASTM D624 / IS 3400 (Part 12)",
+          },
+          { test: "Tension Set", method: "IS 3400 (Part 13)" },
+          {
+            test: "Ultimate Tensile Strength",
+            method: "ASTM D412 / IS 3400 (Part 1)",
+          },
+          {
+            test: "Accelerated Ageing",
+            method: "IS 3400 (Part 4)",
+          },
+        ],
+      },
+    ],
   },
 ];
 
