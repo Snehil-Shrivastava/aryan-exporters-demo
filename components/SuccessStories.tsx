@@ -55,16 +55,19 @@ const SuccessStoriesSection = ({
       className={`flex gap-25 xl:max-1440p:gap-15 ${bgColor} pt-15 max-lg:pb-15`}
     >
       <div className="lg:pb-10 px-10 max-lg:px-4 max-w-[1920px] mx-auto w-full">
-        <h4 className="uppercase font-medium tracking-widest max-lg:text-sm">
+        {/* <h4 className="uppercase font-medium tracking-widest max-lg:text-sm">
           {story}
-        </h4>
-        <h2 className="text-[42px] 1440p:leading-12 max-lg:text-3xl lg:max-1440p:text-4xl font-bold text-brand-red mt-3">
-          {storyTitle}
+        </h4> */}
+        <h2 className="text-[42px] 1440p:leading-12 max-lg:text-3xl lg:max-1440p:text-4xl font-bold text-brand-red mt-3 uppercase">
+          {story}
         </h2>
+        <h3 className="text-3xl 1440p:leading-12 max-lg:text-xl lg:max-1440p:text-2xl font-medium mt-3">
+          {storyTitle}
+        </h3>
         <div className="flex flex-col gap-10 max-lg:gap-6 mt-10 max-lg:mt-4 lg:max-1440p:mt-6">
-          <h3 className="font-medium text-xl max-lg:text-base opacity-80 italic">
+          <h4 className="font-medium text-xl max-lg:text-base opacity-80 italic">
             {text1}
-          </h3>
+          </h4>
           {sideBySide ? (
             <div className="grid grid-cols-2 max-md:grid-cols-1 items-start gap-15 max-md:gap-8">
               <div
@@ -117,7 +120,7 @@ const SuccessStoriesSection = ({
                 {achievementTxt}
               </div>
             )}
-            {tags && (
+            {/* {tags && (
               <div
                 className={`flex flex-col justify-end ${tagsColSpan ? tagsColSpan : ""}`}
               >
@@ -132,7 +135,7 @@ const SuccessStoriesSection = ({
                   ))}
                 </div>
               </div>
-            )}
+            )} */}
           </div>
         </div>
       </div>

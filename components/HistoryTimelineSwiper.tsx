@@ -157,7 +157,7 @@ const GAP_WIDTH = 1.5;
 const TRACK = [...SLIDES, ...SLIDES, ...SLIDES];
 
 // Auto-scroll speed in pixels per second.
-const SCROLL_SPEED = 100;
+const SCROLL_SPEED = 50;
 // How long to wait after a drag or wheel before scrolling on its own again.
 // Long enough for the glide after a flick to finish.
 const RESUME_DELAY_MS = 1200;

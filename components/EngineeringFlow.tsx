@@ -225,7 +225,7 @@ export default function EngineeringFlow() {
         <h2 className="text-2xl md:text-3xl 2xl:text-4xl font-semibold capitalize">
           the enginnering flow
         </h2>
-        <p className="lg:flex lg:flex-col py-0 text-xs md:text-sm xl:text-xs 2xl:text-sm text-gray-600">
+        <p className="lg:flex lg:flex-col py-0 text-xs md:text-sm xl:text-xs 2xl:text-base text-gray-600">
           <span>
             A problem arrives as a drawing, a sample, a challenge, or a
             failure.&nbsp;

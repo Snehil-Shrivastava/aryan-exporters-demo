@@ -1,7 +1,7 @@
 "use client";
 
 import BackgroundVideo from "next-video/background-video";
-import homeHeaderVideo from "@/videos/Aryan_landing.webm";
+import homeHeaderVideo from "@/videos/Aryan Exporters Corporate (Website).mp4";
 
 const HomeCoverVideoHeader = () => {
   const scrollToNext = () => {

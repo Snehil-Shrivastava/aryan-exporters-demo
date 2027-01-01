@@ -17,7 +17,7 @@ const CSRHeader = () => {
             Corporate Social Responsibility
           </p>
           <h1 className="max-lg:text-3xl lg:max-1440p:text-5xl 1440p:text-6xl font-bold 1440p:leading-16">
-            What we do beyond the works
+            What we do Beyond the Works
           </h1>
           <p className="leading-relaxed mt-6 text-lg max-lg:text-base">
             Everything a buyer or an auditor is likely to ask for, in one place,

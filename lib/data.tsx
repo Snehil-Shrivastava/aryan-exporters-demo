@@ -1969,7 +1969,7 @@ export const SupportingCapabilities = [
 ];
 
 export const Story1Arr = {
-  story: "01 - air spring",
+  story: "air spring",
   storyTitle: "A fully indigenised air spring for Indian Railways",
   text1:
     "Eight years of development, built in house down to the bellow, certified by RDSO after a year in service.",
@@ -2036,7 +2036,7 @@ export const Story1Arr = {
 };
 
 export const Story2Arr = {
-  story: "02 - constant contact side bearer",
+  story: "constant contact side bearer",
   storyTitle: "Ending repeat side bearer failures in freight wagons",
   text1:
     "A modular polyurethane and metal design, more than twenty years in service with almost no reported failures.",
@@ -2116,7 +2116,7 @@ export const Story2Arr = {
 };
 
 export const Story3Arr = {
-  story: "03 - rubber bellow",
+  story: "rubber bellow",
   storyTitle: "A single-piece moulded bellow for traction motor cooling",
   text1:
     "Two years of development, first to the Indian market, and the design was handed to Railways so a specification could be written for the industry.",
@@ -2161,7 +2161,7 @@ export const Story3Arr = {
 };
 
 export const Story4Arr = {
-  story: "04 - spring pad",
+  story: "spring pad",
   storyTitle: "The Happy Pad: protecting primary suspension springs",
   text1:
     "Some products are manufactured. Others are invented. The Happy Pad is the second kind, and it is now fitted to the primary suspension of locomotives and passenger coaches alike.",

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 
 import { OurPartnersLogos } from "@/lib/data";
@@ -22,6 +22,18 @@ export default function OurPartners() {
   const scrollDuration =
     (partnerLogos[activeTab].length / referenceCount) * REFERENCE_DURATION;
 
+  const AUTO_SWITCH_MS = 5000;
+
+  useEffect(() => {
+    const id = setInterval(() => {
+      const currentIndex = TABS.findIndex((t) => t.id === activeTab);
+      const nextIndex = (currentIndex + 1) % TABS.length;
+      setActiveTab(TABS[nextIndex].id as keyof typeof OurPartnersLogos);
+    }, AUTO_SWITCH_MS);
+
+    return () => clearInterval(id);
+  }, [activeTab]);
+
   return (
     <div className="flex flex-col gap-8 py-10 sm:gap-10 lg:gap-15 max-1440p:py-0">
       {/* Header Area */}
@@ -29,7 +41,7 @@ export default function OurPartners() {
         <h2 className="text-2xl md:text-3xl 2xl:text-4xl font-semibold capitalize">
           Our Partners
         </h2>
-        <p className="lg:flex lg:flex-col py-0 text-xs md:text-sm xl:text-xs 2xl:text-sm text-gray-600">
+        <p className="lg:flex lg:flex-col py-0 text-xs md:text-sm xl:text-xs 2xl:text-base text-gray-600">
           <span>
             The operators and builders who buy from us, the material companies
             behind our compounds, and the people we develop with.

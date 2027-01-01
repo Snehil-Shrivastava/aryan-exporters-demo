@@ -9,7 +9,7 @@ const AboutLeadership = () => {
         <h2 className="text-2xl md:text-3xl 2xl:text-4xl font-semibold capitalize">
           Leadership
         </h2>
-        <p className="lg:flex lg:flex-col py-0 text-xs md:text-sm xl:text-xs 2xl:text-sm text-gray-600">
+        <p className="lg:flex lg:flex-col py-0 text-xs md:text-sm xl:text-xs 2xl:text-base text-gray-600">
           {/* <span>Aryan Exporters is one of several companies:&nbsp;</span> */}
           <span>The management team</span>
         </p>

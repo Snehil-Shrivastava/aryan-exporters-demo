@@ -122,7 +122,7 @@ const DesktopNavItem = ({ nav }: { nav: NavItem }) => {
   return (
     <li
       ref={ref}
-      className="relative flex h-full items-center font-montserrat"
+      className="relative flex h-full items-center font-montserrat focus-visible:outline-none"
       onPointerEnter={(e) => {
         if (nav.children && e.pointerType === "mouse") setOpen(true);
       }}
@@ -146,7 +146,7 @@ const DesktopNavItem = ({ nav }: { nav: NavItem }) => {
           onClick={onToggle}
           aria-expanded={open}
           aria-haspopup="true"
-          className={`relative flex h-full items-center gap-1 cursor-pointer font-semibold uppercase transition-colors ${
+          className={`relative flex h-full items-center gap-1 cursor-pointer font-semibold uppercase transition-colors focus:outline-none focus-visible:outline-none ${
             isActive
               ? "text-brand-red"
               : open
@@ -171,7 +171,7 @@ const DesktopNavItem = ({ nav }: { nav: NavItem }) => {
       ) : (
         <Link
           href={nav.link}
-          className={`relative flex h-full items-center gap-1 uppercase transition-colors ${
+          className={`relative flex h-full items-center gap-1 uppercase transition-colors focus:outline-none focus-visible:outline-none ${
             isActive
               ? "text-brand-red opacity-100"
               : "opacity-65 hover:opacity-100"
@@ -200,7 +200,7 @@ const DesktopNavItem = ({ nav }: { nav: NavItem }) => {
               <Link
                 href={child.link}
                 onClick={close}
-                className="block px-5 py-3 text-brand-blue transition-colors hover:bg-gray-50 hover:text-brand-red focus-visible:bg-gray-50 focus-visible:text-brand-red focus-visible:outline-none"
+                className="block px-5 py-3 text-brand-blue transition-colors hover:bg-gray-50 hover:text-brand-red focus-visible:bg-gray-50 focus-visible:text-brand-red focus:outline-none focus-visible:outline-none"
               >
                 {child.label}
               </Link>
@@ -320,7 +320,7 @@ const Navbar = () => {
         {/* brand */}
         <Link
           href="/"
-          className="flex flex-1 items-center gap-3 py-4 pl-5 font-bold text-brand-blue sm:gap-4 sm:pl-8 lg:flex-[0.2] lg:py-3.5 1440p:flex-[0.3] 1440p:py-6 1440p:pl-15"
+          className="flex flex-1 items-center gap-3 py-4 pl-5 font-bold text-brand-blue focus:outline-none focus-visible:outline-none sm:gap-4 sm:pl-8 lg:flex-[0.2] lg:py-3.5 1440p:flex-[0.3] 1440p:py-6 1440p:pl-15"
         >
           <Image
             src={aryanExportersLogo}
@@ -368,7 +368,7 @@ const Navbar = () => {
           }
           aria-expanded={isMenuOpen}
           aria-controls="mobile-menu"
-          className="flex shrink-0 items-center justify-center px-5 text-brand-blue transition-colors active:bg-gray-100 lg:hidden"
+          className="flex shrink-0 items-center justify-center px-5 text-brand-blue transition-colors focus:outline-none focus-visible:outline-none active:bg-gray-100 lg:hidden"
         >
           {isMenuOpen ? (
             <X size={26} strokeWidth={2} />
@@ -404,7 +404,7 @@ const Navbar = () => {
                       onClick={() => setOpenSection(isOpen ? null : nav.label)}
                       aria-expanded={isOpen}
                       aria-controls={`mobile-sub-${nav.label}`}
-                      className={`flex w-full items-center justify-between py-3.5 text-[13px] font-semibold uppercase tracking-wide ${
+                      className={`flex w-full items-center justify-between py-3.5 text-[13px] font-semibold uppercase tracking-wide focus:outline-none focus-visible:outline-none ${
                         isActive ? "text-brand-red" : "text-brand-blue"
                       }`}
                     >
@@ -429,7 +429,7 @@ const Navbar = () => {
                             <Link
                               href={child.link}
                               onClick={closeMenu}
-                              className={`block py-2.5 text-[13px] font-medium ${
+                              className={`block py-2.5 text-[13px] font-medium focus:outline-none focus-visible:outline-none ${
                                 pathname === child.link
                                   ? "text-brand-red"
                                   : "text-brand-blue/80"
@@ -446,7 +446,7 @@ const Navbar = () => {
                   <Link
                     href={nav.link}
                     onClick={closeMenu}
-                    className={`flex items-center justify-between py-3.5 text-[13px] font-semibold uppercase tracking-wide ${
+                    className={`flex items-center justify-between py-3.5 text-[13px] font-semibold uppercase tracking-wide focus:outline-none focus-visible:outline-none ${
                       isActive ? "text-brand-red" : "text-brand-blue"
                     }`}
                   >

@@ -6,7 +6,7 @@ const Announcements = () => {
           <h2 className="text-2xl md:text-3xl 2xl:text-4xl font-semibold capitalize">
             Announcements
           </h2>
-          <p className="flex xl:flex-col py-0 text-xs md:text-sm xl:text-xs 2xl:text-sm text-gray-600">
+          <p className="flex xl:flex-col py-0 text-xs md:text-sm xl:text-xs 2xl:text-base text-gray-600">
             <span>What we&nbsp;</span>
             <span>have announced</span>
           </p>

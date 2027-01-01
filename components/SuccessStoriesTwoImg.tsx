@@ -54,15 +54,18 @@ const SuccessStoriesTwoImg = ({
       className={`flex gap-25 xl:max-1440p:gap-15 ${bgColor} pt-15 max-lg:pb-15`}
     >
       <div className="lg:pb-10 px-10 max-lg:px-4 max-w-[1920px] mx-auto w-full">
-        <h4 className="uppercase font-medium tracking-widest max-lg:text-sm">
+        {/* <h4 className="uppercase font-medium tracking-widest max-lg:text-sm">
           {story}
-        </h4>
-        <h2 className="text-[42px] 1440p:leading-12 max-lg:text-3xl lg:max-1440p:text-4xl font-bold text-brand-red mt-3">
-          {storyTitle}
+        </h4> */}
+        <h2 className="text-[42px] 1440p:leading-12 max-lg:text-3xl lg:max-1440p:text-4xl font-bold text-brand-red mt-3 uppercase">
+          {story}
         </h2>
-        <h3 className="font-medium text-xl max-lg:text-base opacity-80 italic mt-10 max-lg:mt-4 lg:max-1440p:mt-6">
-          {text1}
+        <h3 className="text-3xl 1440p:leading-12 max-lg:text-xl lg:max-1440p:text-2xl font-medium mt-3">
+          {storyTitle}
         </h3>
+        <h4 className="font-medium text-xl max-lg:text-base opacity-80 italic mt-10 max-lg:mt-4 lg:max-1440p:mt-6">
+          {text1}
+        </h4>
         {/* flow-root keeps the floated image inside this block */}
         <div className="flow-root mt-10 max-lg:mt-6">
           {/* The float must come before the text that wraps around it */}
@@ -103,7 +106,7 @@ const SuccessStoriesTwoImg = ({
           )}
 
           {/* Inline, not flex, so the tags wrap around the image like text */}
-          {tags && (
+          {/* {tags && (
             <div className="mt-10 max-lg:mt-6">
               {tags.map((tag, index) => (
                 <span
@@ -114,7 +117,7 @@ const SuccessStoriesTwoImg = ({
                 </span>
               ))}
             </div>
-          )}
+          )} */}
         </div>
       </div>
     </div>

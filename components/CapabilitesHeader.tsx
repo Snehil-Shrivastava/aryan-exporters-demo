@@ -17,9 +17,8 @@ const CapabilitesHeader = () => {
             Capabilities
           </p>
           <h1 className="max-lg:text-3xl lg:max-1440p:text-5xl 1440p:text-6xl font-bold 1440p:leading-16">
-            Design, manufacture and test,
-            <br />
-            on one site
+            Design, Manufacture and Test.
+            {/* <br /> */}
           </h1>
           {/* <p className="leading-relaxed mt-6 text-lg max-lg:text-base">
             A requirement arrives as a drawing, a sample or a failure. It leaves

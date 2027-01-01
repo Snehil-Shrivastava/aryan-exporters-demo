@@ -86,7 +86,7 @@ export default function ExpandingSlider() {
     if (paused) return;
     const id = setInterval(
       () => setActive((i) => (i + 1) % slides.length),
-      4000,
+      3000,
     );
     return () => clearInterval(id);
   }, [paused, active]);

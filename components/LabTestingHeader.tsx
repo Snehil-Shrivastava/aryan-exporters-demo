@@ -18,7 +18,7 @@ const LabTestingHeader = () => {
             Lab and Testing
           </p>
           <h1 className="max-lg:text-3xl lg:max-1440p:text-5xl 1440p:text-6xl font-bold 1440p:leading-16">
-            Our laboratory is NABL accredited
+            Our Laboratory is NABL Accredited
           </h1>
           {/* <div className="overflow-hidden rounded-xl xl:hidden max-lg:mt-5 lg:max-xl:mt-8">
             <Image src={labTestingHeader} alt="" />

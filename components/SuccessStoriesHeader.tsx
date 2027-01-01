@@ -16,13 +16,13 @@ const SuccessStoriesHeader = () => {
           <div className="relative z-10">
             {/* <p className="text-2xl max-lg:text-lg font-medium mb-2">Success</p> */}
             <h1 className="max-lg:text-3xl lg:max-1440p:text-5xl 1440p:text-6xl font-bold 1440p:leading-16">
-              Success stories
+              Success Stories
             </h1>
-            <p className="leading-relaxed mt-6 text-lg max-md:text-sm md:max-lg:text-base">
+            {/* <p className="leading-relaxed mt-6 text-lg max-md:text-sm md:max-lg:text-base">
               Four developments, each of which started with a requirement Indian
               Railways could not yet meet. Here is what was asked for, what
               stood in the way, and what the component does in service today.
-            </p>
+            </p> */}
           </div>
         </div>
       </div>
