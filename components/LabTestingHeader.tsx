@@ -44,10 +44,10 @@ const LabTestingHeader = () => {
               NABL to ISO/IEC 17025:2017. That is the international standard for
               the competence of testing laboratories.
             </p>
-            <p className="leading-relaxed mt-6 text-lg max-lg:text-sm">
+            {/* <p className="leading-relaxed mt-6 text-lg max-lg:text-sm">
               Our certificate number is NABLT0726UP18835. It was issued on 29
               July 2026 and runs to 28 July 2030.
-            </p>
+            </p> */}
             <p className="leading-relaxed mt-6 text-lg max-lg:text-sm">
               The accreditation covers testing at our works at B-1, Industrial
               Area, Amausi, Lucknow. It is held by the laboratory. It is not a

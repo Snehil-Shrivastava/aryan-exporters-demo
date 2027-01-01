@@ -1945,24 +1945,24 @@ export const CapabilitiesStages: {
 export const SupportingCapabilities = [
   {
     index: "01",
-    heading: "Materials and compounding",
+    heading: "Materials and Compounding",
     para1: `The compound is the product; everything else is shape. Two components with identical drawings and different compounds are different components, and most failures brought to us turn out to be material failures in a geometry costume.`,
     para2: `Compounds are developed and mixed in house on an automatic internal mixer with PLC-controlled chemical batching, so a compound made in March is the compound made in September. Natural and synthetic rubber, cast polyurethane, thermoplastic polyurethane, thermoplastic elastomers, and rubber bonded to metal. Every batch goes on the rheometer before it is permitted to be moulded.`,
   },
   {
     index: "02",
-    heading: "Tool room and mould making",
+    heading: "Tool Room and Mould Making",
     para1: `Most of the time lost in developing a rubber component is not spent developing it. It is spent waiting for somebody else’s tool room. Ours is on site, so the first sample, the review, the change and the second sample happen within one week rather than across three suppliers and two months.Mould design and manufacture, and an engineering workshop alongside it`,
   },
   {
     index: "03",
-    heading: "Metal preparation and bonding",
+    heading: "Metal Preparation and Bonding",
     para1: `A rubber-to-metal component is only as good as the preparation underneath it. Metal blanking, surface preparation and automatic adhesive application are all carried out here, and that last step is automated precisely because it is the one that decides whether the bond holds.`,
     para2: `It is also what allows the group to supply complete bonded assemblies, with housings and mounting plates forged by Steel Industries within the group.`,
   },
   {
     index: "04",
-    heading: "Polyurethane plant",
+    heading: "Polyurethane Plant",
     para1: `A cast and thermoplastic polyurethane shop, with PLC-controlled polyurethane injection. It is the capability behind the constant contact side bearer, the TPU spring pad and the engineering products range.`,
     para2: `Work with international polymer manufacturers on thermoplastic and castable systems is how new material technology reaches this shop floor.`,
   },

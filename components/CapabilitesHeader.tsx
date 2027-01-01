@@ -55,16 +55,16 @@ const CapabilitesHeader = () => {
           <hr className="border-neutral-300" />
           <div className="flex max-lg:flex-col gap-8 max-lg:gap-4 items-center">
             <h2 className="inline-block font-bold text-4xl max-lg:text-2xl lg:max-xl:text-2xl">
-              ISO Certified
+              ISO / IRIS / ZED Certified
             </h2>
             <p className="inline-block max-lg:text-sm max-lg:text-center max-2xl:max-w-75 flex-1">
-              Since 1999 Certified to ISO 9001
+              Multiple certification of our facilities
             </p>
           </div>
           <hr className="border-neutral-300" />
           <div className="flex max-lg:flex-col gap-8 max-lg:gap-4 items-center">
             <h2 className="inline-block font-bold text-4xl max-lg:text-2xl lg:max-xl:text-2xl">
-              Accredited Lab
+              NABL Accredited Lab
             </h2>
             <p className="inline-block max-lg:text-sm max-lg:text-center max-2xl:max-w-75 flex-1">
               The laboratory holds ISO/IEC 17025:2017 accreditation

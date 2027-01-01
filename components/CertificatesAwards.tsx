@@ -212,37 +212,44 @@ const timelineData = [
   {
     id: "iso",
     year: "1999",
-    label: "ISO 9001, first certified",
-    text: "Currently ISO 9001:2015, certificate C899464 by DNV, valid to 17 May 2029.",
+    label: "ISO 9001 Certified",
+    // text: "Currently ISO 9001:2015, certificate C899464 by DNV, valid to 17 May 2029.",
     logo: "/images/iso.png",
   },
   {
     id: "msme",
     year: "2009",
     label: "MSME National Award, Entrepreneurship",
-    text: "Ministry of Micro, Small and Medium Enterprises. Special Recognition Award for outstanding entrepreneurship, to Shri Ravi Sood.",
+    // text: "Ministry of Micro, Small and Medium Enterprises. Special Recognition Award for outstanding entrepreneurship, to Shri Ravi Sood.",
     logo: "/images/msme.png",
   },
   {
     id: "msme",
     year: "2010",
     label: "MSME National Award, Research and Development",
-    text: "Ministry of Micro, Small and Medium Enterprises. Special Recognition Award for research and development.",
+    // text: "Ministry of Micro, Small and Medium Enterprises. Special Recognition Award for research and development.",
     logo: "/images/msme.png",
   },
   {
     id: "iris",
     year: "2025",
-    label: "IRIS certified for rolling stock",
-    text: "Register C545422 by DNV Business Assurance India, valid to 3 August 2028.",
+    label: "IRIS Certified for Rolling Stock",
+    // text: "Register C545422 by DNV Business Assurance India, valid to 3 August 2028.",
     logo: "/images/iris.png",
   },
   {
     id: "nabl",
     year: "2026",
-    label: "NABL laboratory accreditation",
-    text: "ISO/IEC 17025:2017 for the laboratory at the works, certificate NABLT0726UP18835, valid to 28 July 2030.",
+    label: "NABL Laboratory Accreditation",
+    // text: "ISO/IEC 17025:2017 for the laboratory at the works, certificate NABLT0726UP18835, valid to 28 July 2030.",
     logo: "/images/nabl_logo_png.png",
+  },
+  {
+    id: "zed",
+    year: "2026",
+    label: "ZED Certified",
+    // text: "ISO/IEC 17025:2017 for the laboratory at the works, certificate NABLT0726UP18835, valid to 28 July 2030.",
+    logo: "/images/ZED-Logos-05.png",
   },
 ];
 
@@ -355,7 +362,7 @@ const CertificatesAwards = () => {
                     alt={`${item.year} certification`}
                     fill
                     // sizes="(min-width: 1280px) 100px, 96px"
-                    className={`object-contain ${item.id === "nabl" ? "scale-150" : item.id === "msme" ? "scale-150" : ""}`}
+                    className={`object-contain ${item.id === "nabl" ? "scale-150" : item.id === "msme" ? "scale-150" : item.id === "zed" ? "scale-130" : ""}`}
                   />
                 </div>
 
@@ -379,9 +386,9 @@ const CertificatesAwards = () => {
                   <p className="mt-2 text-sm font-medium leading-snug text-gray-800">
                     {item.label}
                   </p>
-                  <p className="mt-2 text-xs leading-snug text-gray-800">
+                  {/* <p className="mt-2 text-xs leading-snug text-gray-800">
                     {item.text}
-                  </p>
+                  </p> */}
                 </div>
               </div>
             );
